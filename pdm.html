@@ -166,7 +166,7 @@ section{padding:clamp(56px,7.5vh,96px) 0}
 @media(max-width:560px){.logos{grid-template-columns:repeat(2,1fr)}}
 .lg{min-height:132px;background:var(--surface);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:18px 14px;transition:.25s}
 .lg:hover{border-color:var(--accent-line);background:var(--surface-2)}
-.lg img{width:52px;height:52px;object-fit:contain;opacity:.66;transition:.25s;flex-shrink:0}
+.lg img{width:100%;height:68px;object-fit:contain;background:#fff;border-radius:8px;padding:8px 10px;box-sizing:border-box;opacity:1;transition:.25s;flex-shrink:0}
 .lg:hover img{opacity:1}
 .lg .lgn{text-align:center;color:var(--muted);font-size:.82rem;font-weight:600;line-height:1.35;transition:.25s}
 .lg:hover .lgn{color:var(--text)}
@@ -627,26 +627,20 @@ const RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- Organizations (real entities only) ---------- */
 const ORGS=[
- {s:'moenergy', m:'MoE', d:'moenergy.gov.sa', en:'Ministry of Energy',        ar:'وزارة الطاقة'},
- {s:'swa',      m:'SWA', d:'swa.gov.sa',      en:'Saudi Water Authority',     ar:'الهيئة السعودية للمياه'},
- {s:'mewa',     m:'MEWA', d:'mewa.gov.sa',     en:'MEWA',                      ar:'وزارة البيئة والمياه والزراعة'},
- {s:'zatca',    m:'ZATCA', d:'zatca.gov.sa',    en:'ZATCA',                     ar:'هيئة الزكاة والضريبة والجمارك'},
- {s:'misa',     m:'MISA', d:'misa.gov.sa',     en:'Ministry of Investment',    ar:'وزارة الاستثمار'},
- {s:'imamu',    m:'IMSIU', d:'imamu.edu.sa',    en:'Imam Mohammad Ibn Saud University', ar:'جامعة الإمام محمد بن سعود'},
- {s:'pnu',      m:'PNU', d:'pnu.edu.sa',      en:'Princess Nourah University',ar:'جامعة الأميرة نورة'},
- {s:'petromin', m:'PTM', d:'petromin.com',    en:'Petromin',                  ar:'بترومين'},
- {s:'sasco',    m:'SASCO', d:'sasco.com.sa',    en:'SASCO',                     ar:'ساسكو'},
+ {s:'moenergy', f:'moenergy.svg', m:'MoE', d:'moenergy.gov.sa', en:'Ministry of Energy',        ar:'وزارة الطاقة'},
+ {s:'swa', f:'swa.png', m:'SWA', d:'swa.gov.sa',      en:'Saudi Water Authority',     ar:'الهيئة السعودية للمياه'},
+ {s:'mewa', f:'mewa.png', m:'MEWA', d:'mewa.gov.sa',     en:'MEWA',                      ar:'وزارة البيئة والمياه والزراعة'},
+ {s:'zatca', f:'zatca.svg', m:'ZATCA', d:'zatca.gov.sa',    en:'ZATCA',                     ar:'هيئة الزكاة والضريبة والجمارك'},
+ {s:'misa', f:'misa.svg', m:'MISA', d:'misa.gov.sa',     en:'Ministry of Investment',    ar:'وزارة الاستثمار'},
+ {s:'imamu', f:'imamu.png', m:'IMSIU', d:'imamu.edu.sa',    en:'Imam Mohammad Ibn Saud University', ar:'جامعة الإمام محمد بن سعود'},
+ {s:'pnu', f:'pnu.svg', m:'PNU', d:'pnu.edu.sa',      en:'Princess Nourah University',ar:'جامعة الأميرة نورة'},
+ {s:'petromin', f:'petromin.png', m:'PTM', d:'petromin.com',    en:'Petromin',                  ar:'بترومين'},
+ {s:'sasco', f:'sasco.png', bg:'#1F3A5F', m:'SASCO', d:'sasco.com.sa',    en:'SASCO',                     ar:'ساسكو'},
 ];
 function orgFallback(img){
-  if(!img||!img.parentElement) return;
-  const st=+(img.dataset.st||0);
-  if(st===0){ img.dataset.st=1; img.src='logos/'+img.dataset.slug+'.png'; return; }
-  // last resort: inline monogram so a tile is never empty and never 404s
-  img.dataset.st=2;
+  if(!img) return;
   const mono=img.dataset.mono||'—';
-  const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">'+
-    '<circle cx="80" cy="80" r="66" fill="none" stroke="#8FA0B4" stroke-width="3"/>'+
-    '<text x="80" y="80" text-anchor="middle" dominant-baseline="central" font-family="Inter,sans-serif" font-weight="700" font-size="34" fill="#D7DEE7">'+mono+'</text></svg>';
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160"><circle cx="80" cy="80" r="66" fill="none" stroke="#6B7C93" stroke-width="3"/><text x="80" y="80" text-anchor="middle" dominant-baseline="central" font-family="Inter,sans-serif" font-weight="700" font-size="30" fill="#2B3645">'+mono+'</text></svg>';
   img.onerror=null;
   img.src='data:image/svg+xml;utf8,'+encodeURIComponent(svg);
 }
@@ -655,7 +649,7 @@ function renderOrgs(l){
   g.innerHTML=ORGS.map(o=>{
     const nm=l==='ar'?o.ar:o.en;
     return '<div class="lg">'+
-      '<img alt="'+nm+'" data-slug="'+o.s+'" data-mono="'+o.m+'" data-st="0" src="logos/'+o.s+'.svg" onerror="orgFallback(this)">'+
+      '<img alt="'+nm+'" data-slug="'+o.s+'" data-mono="'+o.m+'" src="logos/'+o.f+'"'+(o.bg?' style="background:'+o.bg+'"':'')+' onerror="orgFallback(this)">'+
       '<span class="lgn">'+nm+'</span></div>';
   }).join('');
 }
