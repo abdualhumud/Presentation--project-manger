@@ -638,23 +638,6 @@
     .cmd-desc { font-size: 0.862rem; color: var(--muted); line-height: 1.65; }
 
     /* GOV NODES */
-    .gov-nodes { display: flex; flex-direction: column; gap: 0.9rem; }
-    .gov-node {
-      padding: 0.95rem 1.1rem;
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.07);
-      border-radius: 10px;
-      transition: border-color 0.2s;
-    }
-    .gov-node:hover { border-color: rgba(240,192,64,0.2); }
-    .gov-node-name {
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--chrome-l);
-      font-family: 'JetBrains Mono', monospace;
-      margin-bottom: 0.3rem;
-    }
-    .gov-node-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
 
     /* ═══════════════════════════════════════════════════════════════
        COMPLIANCE BANNER
@@ -1216,28 +1199,6 @@
           <p class="cmd-desc" data-i18n="jira-desc">Cross-discipline daily intelligence reports — PM sprint status, product metrics, BD pipeline — auto-generated from Jira and dispatched via Outlook.</p>
         </div>
 
-        <!-- C: Governance Engines -->
-        <div class="cmd-card rv" style="transition-delay:0.2s">
-          <div class="cmd-header">
-            <div class="cmd-title" data-i18n="gov-title">Governance Engines</div>
-            <div class="status-badge">&#x1F7E2; Deployed</div>
-          </div>
-          <div class="gov-nodes">
-            <div class="gov-node">
-              <div class="gov-node-name">Zimam</div>
-              <p class="gov-node-desc" data-i18n="zimam-desc">Executive governance audit dashboard — real-time KPI visibility</p>
-            </div>
-            <div class="gov-node">
-              <div class="gov-node-name">HubEat</div>
-              <p class="gov-node-desc" data-i18n="hubEat-desc">GCP-powered fleet &amp; logistics optimization hub</p>
-            </div>
-            <div class="gov-node">
-              <div class="gov-node-name">REMS</div>
-              <p class="gov-node-desc" data-i18n="rems-desc">Real Estate &amp; security compliance engine — OWASP certified</p>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -1268,30 +1229,30 @@
     </div>
     <div class="marquee-outer">
       <div class="marquee-track" id="marquee-track">
-        <span class="logo-tile"><img src="https://logo.clearbit.com/aramco.com?size=200" alt="Aramco" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Aramco</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/petromin.com?size=200" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/sasco.com.sa?size=200" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/catrion.com?size=200" alt="Catrion" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Catrion</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/supermile.com.sa?size=200" alt="Super Mile" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Super Mile</b></span>
+        <span class="logo-tile is-text"><b class="lf">Aramco</b></span>
+        <span class="logo-tile"><img src="logos/petromin.png" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
+        <span class="logo-tile" style="background:#1F3A5F"><img src="logos/sasco.png" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
+        <span class="logo-tile is-text"><b class="lf">Catrion</b></span>
+        <span class="logo-tile is-text"><b class="lf">Super Mile</b></span>
         <span class="logo-tile is-text"><b class="lf">Titonka</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/swa.gov.sa?size=200" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/moenergy.gov.sa?size=200" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/mewa.gov.sa?size=200" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/zatca.gov.sa?size=200" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/misa.gov.sa?size=200" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/jeddah.gov.sa?size=200" alt="Jeddah Municipality" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Jeddah Municipality</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/aramco.com?size=200" alt="Aramco" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Aramco</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/petromin.com?size=200" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/sasco.com.sa?size=200" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/catrion.com?size=200" alt="Catrion" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Catrion</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/supermile.com.sa?size=200" alt="Super Mile" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Super Mile</b></span>
+        <span class="logo-tile"><img src="logos/swa.png" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
+        <span class="logo-tile"><img src="logos/moenergy.svg" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
+        <span class="logo-tile"><img src="logos/mewa.png" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
+        <span class="logo-tile"><img src="logos/zatca.svg" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
+        <span class="logo-tile"><img src="logos/misa.svg" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
+        <span class="logo-tile is-text"><b class="lf">Jeddah Municipality</b></span>
+        <span class="logo-tile is-text"><b class="lf">Aramco</b></span>
+        <span class="logo-tile"><img src="logos/petromin.png" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
+        <span class="logo-tile" style="background:#1F3A5F"><img src="logos/sasco.png" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
+        <span class="logo-tile is-text"><b class="lf">Catrion</b></span>
+        <span class="logo-tile is-text"><b class="lf">Super Mile</b></span>
         <span class="logo-tile is-text"><b class="lf">Titonka</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/swa.gov.sa?size=200" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/moenergy.gov.sa?size=200" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/mewa.gov.sa?size=200" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/zatca.gov.sa?size=200" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/misa.gov.sa?size=200" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
-        <span class="logo-tile"><img src="https://logo.clearbit.com/jeddah.gov.sa?size=200" alt="Jeddah Municipality" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Jeddah Municipality</b></span>
+        <span class="logo-tile"><img src="logos/swa.png" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
+        <span class="logo-tile"><img src="logos/moenergy.svg" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
+        <span class="logo-tile"><img src="logos/mewa.png" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
+        <span class="logo-tile"><img src="logos/zatca.svg" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
+        <span class="logo-tile"><img src="logos/misa.svg" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
+        <span class="logo-tile is-text"><b class="lf">Jeddah Municipality</b></span>
       </div>
     </div>
   </section>
@@ -1321,8 +1282,8 @@
           <div class="tl-year">2023</div>
           <div class="tl-dot"></div>
           <div class="tl-body">
-            <div class="tl-title" data-i18n="tl23-title">Rased Sprint &amp; HubEat Launch</div>
-            <p class="tl-desc" data-i18n="tl23-desc">Led the Rased Sprint achieving 500% fleet growth — the most ambitious operational scale-up in the portfolio. Simultaneously shipped the HubEat GCP-powered logistics platform from concept to production.</p>
+            <div class="tl-title" data-i18n="tl23-title">Rased Sprint</div>
+            <p class="tl-desc" data-i18n="tl23-desc">Led the Rased Sprint achieving 500% fleet growth — the most ambitious operational scale-up in the portfolio.</p>
             <div class="tl-chips">
               <span class="tl-chip g">PM</span>
               <span class="tl-chip c">PdM</span>
@@ -1348,7 +1309,7 @@
           <div class="tl-dot"></div>
           <div class="tl-body">
             <div class="tl-title" data-i18n="tl25-title">Full Hybrid Executive — 4× Revenue</div>
-            <p class="tl-desc" data-i18n="tl25-desc">Completed the REMS security audit (OWASP certified), launched the Zimam executive governance dashboard, and delivered 4× revenue growth across the full portfolio — cementing the hybrid executive profile.</p>
+            <p class="tl-desc" data-i18n="tl25-desc">Delivered 4× revenue growth across the full portfolio — cementing the hybrid executive profile.</p>
             <div class="tl-chips">
               <span class="tl-chip g">PM</span>
               <span class="tl-chip c">PdM</span>
@@ -1379,7 +1340,7 @@
         <div class="cap-card rv" style="transition-delay:0.1s">
           <div class="cap-icon c">&#9729;</div>
           <div class="cap-title" data-i18n="cap2-title">GCP Cloud Infrastructure</div>
-          <p class="cap-desc" data-i18n="cap2-desc">Google Cloud Platform architecture powering HubEat's logistics engine. Scalable, fault-tolerant, production-grade deployments for Saudi enterprise workloads.</p>
+          <p class="cap-desc" data-i18n="cap2-desc">Google Cloud Platform architecture. Scalable, fault-tolerant, production-grade deployments for Saudi enterprise workloads.</p>
           <div class="cap-accent c"></div>
         </div>
 
@@ -1400,7 +1361,7 @@
         <div class="cap-card rv" style="transition-delay:0.2s">
           <div class="cap-icon ch">&#11042;</div>
           <div class="cap-title" data-i18n="cap5-title">Automated AI Systems</div>
-          <p class="cap-desc" data-i18n="cap5-desc">Zimam governance engine, HubEat logistics AI, REMS compliance automation, and CRM intelligence pipelines — intelligence embedded in operations.</p>
+          <p class="cap-desc" data-i18n="cap5-desc">CRM intelligence pipelines and automated reporting — intelligence embedded in operations.</p>
           <div class="cap-accent ch"></div>
         </div>
 
@@ -1485,32 +1446,28 @@
         'crm-desc':         'Unified CRM pipeline for 380+ enterprise clients — Odoo & Zoho integrated with OAuth 2.0 on Vercel. Automated lead-to-contract tracking across all BD activities.',
         'jira-title':       'Executive Intelligence Hub',
         'jira-desc':        'Cross-discipline daily intelligence reports — PM sprint status, product metrics, BD pipeline — auto-generated from Jira and dispatched via Outlook.',
-        'gov-title':        'Governance Engines',
-        'zimam-desc':       'Executive governance audit dashboard — real-time KPI visibility',
-        'hubEat-desc':      'GCP-powered fleet & logistics optimization hub',
-        'rems-desc':        'Real Estate & security compliance engine — OWASP certified',
         'compliance-label': 'Compliance Rate',
         'clients-label':    'Serving Saudi Arabia\'s Most Strategic Organizations',
         'title-journey':    'The Executive Journey',
         'tl22-title':       'CRM Architecture & First Major BD Win',
         'tl22-desc':        'Launched the unified CRM integration architecture on Vercel with Odoo & Zoho. Secured the first major enterprise contract: Petromin fleet partnership — setting the foundation for 380+ client scale.',
-        'tl23-title':       'Rased Sprint & HubEat Launch',
-        'tl23-desc':        'Led the Rased Sprint achieving 500% fleet growth — the most ambitious operational scale-up in the portfolio. Simultaneously shipped the HubEat GCP-powered logistics platform from concept to production.',
+        'tl23-title':       'Rased Sprint',
+        'tl23-desc':        'Led the Rased Sprint achieving 500% fleet growth — the most ambitious operational scale-up in the portfolio.',
         'tl24-title':       '#1 App Store & 380+ Enterprise Milestone',
         'tl24-desc':        'Mojaz secured the #1 App Store ranking — a product milestone achieved through rigorous lifecycle management. BD pipeline reached 380+ active enterprise clients across Saudi Arabia.',
         'tl25-title':       'Full Hybrid Executive — 4× Revenue',
-        'tl25-desc':        'Completed the REMS security audit (OWASP certified), launched the Zimam executive governance dashboard, and delivered 4× revenue growth across the full portfolio.',
+        'tl25-desc':        'Delivered 4× revenue growth across the full portfolio.',
         'title-caps':       'Core Executive Capabilities',
         'cap1-title':       'PMP® Execution Framework',
         'cap1-desc':        'PMBOK-aligned governance applied across every project engagement. 90% OTD, 40+ POs, 55+ contracts delivered with zero compliance failures.',
         'cap2-title':       'GCP Cloud Infrastructure',
-        'cap2-desc':        'Google Cloud Platform architecture powering HubEat\'s logistics engine. Scalable, fault-tolerant, production-grade deployments for Saudi enterprise workloads.',
+        'cap2-desc':        'Google Cloud Platform architecture. Scalable, fault-tolerant, production-grade deployments for Saudi enterprise workloads.',
         'cap3-title':       'Design Thinking Systems',
         'cap3-desc':        'Human-centered product design methodology embedded in every sprint. From user research to #1 App Store ranking — design is a competitive weapon.',
         'cap4-title':       'Risk & Governance',
         'cap4-desc':        'Executive-level risk architecture — OWASP security certification, real-time KPI dashboards, and audit trails across all active programs.',
         'cap5-title':       'Automated AI Systems',
-        'cap5-desc':        'Zimam governance engine, HubEat logistics AI, REMS compliance automation, and CRM intelligence pipelines — intelligence embedded in operations.',
+        'cap5-desc':        'CRM intelligence pipelines and automated reporting — intelligence embedded in operations.',
         'cap6-title':       'Executive Network',
         'cap6-desc':        'Deep relationships across Saudi Arabia\'s strategic sectors — Petromin, SASCO, MEWA, Ministry of Energy. 380+ enterprise clients built through trust and delivery.',
         'contact-title':    'Ready to Build Something Extraordinary?',
@@ -1549,32 +1506,28 @@
         'crm-desc':         'خط أنابيب CRM موحد لـ 380+ عميل — Odoo و Zoho مع OAuth 2.0 على Vercel. تتبع آلي من الفرصة للعقد.',
         'jira-title':       'مركز الذكاء التنفيذي',
         'jira-desc':        'تقارير ذكاء يومية — حالة السبرينت، مقاييس المنتج، خط البيع — من Jira عبر Outlook.',
-        'gov-title':        'محركات الحوكمة',
-        'zimam-desc':       'لوحة تدقيق الحوكمة — رؤية KPI فورية',
-        'hubEat-desc':      'مركز تحسين الأسطول واللوجستيكات بـ GCP',
-        'rems-desc':        'محرك امتثال العقارات والأمن — OWASP معتمد',
         'compliance-label': 'معدل الامتثال',
         'clients-label':    'نخدم أكثر المنظمات استراتيجية في المملكة',
         'title-journey':    'مسيرة المدير التنفيذي',
         'tl22-title':       'بنية CRM وأول انتصار تجاري كبير',
         'tl22-desc':        'إطلاق بنية CRM الموحدة. تأمين أول عقد مؤسسي: شراكة أسطول بيترومين.',
-        'tl23-title':       'سبرينت راصد وإطلاق HubEat',
-        'tl23-desc':        'قيادة سبرينت راصد لتحقيق نمو 500% في الأسطول. شحن منصة HubEat من الفكرة إلى الإنتاج.',
+        'tl23-title':       'سبرينت راصد',
+        'tl23-desc':        'قيادة سبرينت راصد لتحقيق نمو 500% في الأسطول.',
         'tl24-title':       'المرتبة الأولى App Store و380+ مؤسسة',
         'tl24-desc':        'حصل موجاز على المرتبة الأولى. وصل خط البيع إلى 380+ عميل عبر المملكة.',
         'tl25-title':       'المدير الهجين الكامل — نمو 4×',
-        'tl25-desc':        'اكتمال تدقيق REMS الأمني OWASP، إطلاق لوحة زمام، وتحقيق نمو 4× في الإيرادات.',
+        'tl25-desc':        'نمو 4× في الإيرادات عبر المحفظة بالكامل.',
         'title-caps':       'الكفاءات التنفيذية الأساسية',
         'cap1-title':       'إطار تنفيذ PMP®',
         'cap1-desc':        'حوكمة PMBOK على كل مشاركة. 90% تسليم في الوقت، 40+ أمر شراء، 55+ عقداً.',
         'cap2-title':       'بنية GCP السحابية',
-        'cap2-desc':        'معمارية Google Cloud تُشغّل محرك لوجستيكات HubEat. نشر قابل للتوسع وعالي الجاهزية.',
+        'cap2-desc':        'معمارية Google Cloud. نشر قابل للتوسع وعالي الجاهزية.',
         'cap3-title':       'أنظمة التفكير التصميمي',
         'cap3-desc':        'منهجية تصميم تتمحور حول المستخدم في كل سبرينت. من البحث إلى المرتبة الأولى.',
         'cap4-title':       'المخاطر والحوكمة',
         'cap4-desc':        'هندسة مخاطر تنفيذية — اعتماد OWASP، لوحات KPI فورية، ومسارات تدقيق.',
         'cap5-title':       'أنظمة الذكاء الاصطناعي الآلية',
-        'cap5-desc':        'زمام، HubEat، REMS، وخطوط ذكاء CRM — ذكاء مدمج مباشرة في العمليات.',
+        'cap5-desc':        'خطوط ذكاء CRM وتقارير آلية — ذكاء مدمج مباشرة في العمليات.',
         'cap6-title':       'الشبكة التنفيذية',
         'cap6-desc':        'علاقات عميقة عبر القطاعات الاستراتيجية — بيترومين، ساسكو، ميوا، وزارة الطاقة. 380+ عميل.',
         'contact-title':    'هل أنت مستعد لبناء شيء استثنائي؟',
