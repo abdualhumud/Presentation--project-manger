@@ -370,6 +370,12 @@
       mask: radial-gradient(closest-side, transparent calc(100% - 2px), #000 calc(100% - 1px));
       animation: spin 16s linear infinite reverse;
     }
+    html { overflow-x: hidden; }
+    @media (max-width: 480px) {
+      .t-ring.r-gold { inset: -8px; }
+      .t-ring.r-cyan { inset: -14px; }
+      .t-ring.r-green { inset: -20px; }
+    }
 
     /* ORBIT ICONS */
     .orbit-ic {
