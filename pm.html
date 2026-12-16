@@ -466,27 +466,6 @@
     .exec-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.65; margin-bottom: 1rem; }
     .exec-status { font-size: 0.78rem; font-weight: 700; color: var(--accent-l); font-family: var(--font-mono); }
 
-    .gov-nodes { display: flex; flex-direction: column; gap: 0.7rem; }
-    .gov-node {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.06);
-      border-radius: 10px;
-      padding: 0.7rem 0.9rem;
-      display: flex;
-      align-items: flex-start;
-      gap: 0.7rem;
-      transition: border-color 0.2s, background 0.2s;
-    }
-    .gov-node:hover {
-      border-color: rgba(16,185,129,0.25);
-      background: rgba(16,185,129,0.04);
-    }
-    .gov-dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
-    .gov-dot.zimam  { background: #818CF8; }
-    .gov-dot.hubeat { background: #FB923C; }
-    .gov-dot.rems   { background: #F43F5E; }
-    .gov-name { font-weight: 700; font-size: 0.88rem; color: var(--text); margin-bottom: 0.2rem; }
-    .gov-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
 
     /* CLIENT MARQUEE */
     .marquee-section {
@@ -861,36 +840,6 @@
           <div class="term-dot green"></div>
         </div>
         <div class="exec-card-body">
-          <div class="exec-card-header">
-            <span class="exec-icon">◈</span>
-            <span class="exec-title" data-i18n="gov_title">Governance Engines</span>
-          </div>
-          <div class="gov-nodes">
-            <div class="gov-node">
-              <div class="gov-dot zimam"></div>
-              <div>
-                <div class="gov-name">Zimam</div>
-                <div class="gov-desc" data-i18n="zimam_desc">Executive audit dashboard — real-time governance visibility</div>
-              </div>
-            </div>
-            <div class="gov-node">
-              <div class="gov-dot hubeat"></div>
-              <div>
-                <div class="gov-name">HubEat</div>
-                <div class="gov-desc" data-i18n="hubeat_desc">Gathering logistics hub — optimized fleet dispatch &amp; tracking</div>
-              </div>
-            </div>
-            <div class="gov-node">
-              <div class="gov-dot rems"></div>
-              <div>
-                <div class="gov-name">REMS</div>
-                <div class="gov-desc" data-i18n="rems_desc">Deep security code scan — OWASP compliance engine</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
     </div>
   </section>
 
@@ -900,58 +849,58 @@
     <div class="marquee-rows rv" style="transition-delay:0.1s">
       <div class="marquee-outer">
         <div class="marquee-track" id="track1">
-          <span class="logo-tile"><img src="https://logo.clearbit.com/aramco.com?size=200" alt="Aramco" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Aramco</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/petromin.com?size=200" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/sasco.com.sa?size=200" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/catrion.com?size=200" alt="Catrion" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Catrion</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/supermile.com.sa?size=200" alt="Super Mile" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Super Mile</b></span>
+          <span class="logo-tile is-text"><b class="lf">Aramco</b></span>
+          <span class="logo-tile"><img src="logos/petromin.png" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
+          <span class="logo-tile" style="background:#1F3A5F"><img src="logos/sasco.png" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
+          <span class="logo-tile is-text"><b class="lf">Catrion</b></span>
+          <span class="logo-tile is-text"><b class="lf">Super Mile</b></span>
           <span class="logo-tile is-text"><b class="lf">Titonka</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/swa.gov.sa?size=200" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/moenergy.gov.sa?size=200" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/mewa.gov.sa?size=200" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/zatca.gov.sa?size=200" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/misa.gov.sa?size=200" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/jeddah.gov.sa?size=200" alt="Jeddah Municipality" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Jeddah Municipality</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/aramco.com?size=200" alt="Aramco" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Aramco</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/petromin.com?size=200" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/sasco.com.sa?size=200" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/catrion.com?size=200" alt="Catrion" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Catrion</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/supermile.com.sa?size=200" alt="Super Mile" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Super Mile</b></span>
+          <span class="logo-tile"><img src="logos/swa.png" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
+          <span class="logo-tile"><img src="logos/moenergy.svg" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
+          <span class="logo-tile"><img src="logos/mewa.png" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
+          <span class="logo-tile"><img src="logos/zatca.svg" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
+          <span class="logo-tile"><img src="logos/misa.svg" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
+          <span class="logo-tile is-text"><b class="lf">Jeddah Municipality</b></span>
+          <span class="logo-tile is-text"><b class="lf">Aramco</b></span>
+          <span class="logo-tile"><img src="logos/petromin.png" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
+          <span class="logo-tile" style="background:#1F3A5F"><img src="logos/sasco.png" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
+          <span class="logo-tile is-text"><b class="lf">Catrion</b></span>
+          <span class="logo-tile is-text"><b class="lf">Super Mile</b></span>
           <span class="logo-tile is-text"><b class="lf">Titonka</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/swa.gov.sa?size=200" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/moenergy.gov.sa?size=200" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/mewa.gov.sa?size=200" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/zatca.gov.sa?size=200" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/misa.gov.sa?size=200" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/jeddah.gov.sa?size=200" alt="Jeddah Municipality" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Jeddah Municipality</b></span>
+          <span class="logo-tile"><img src="logos/swa.png" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
+          <span class="logo-tile"><img src="logos/moenergy.svg" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
+          <span class="logo-tile"><img src="logos/mewa.png" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
+          <span class="logo-tile"><img src="logos/zatca.svg" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
+          <span class="logo-tile"><img src="logos/misa.svg" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
+          <span class="logo-tile is-text"><b class="lf">Jeddah Municipality</b></span>
         </div>
       </div>
       <div class="marquee-outer">
         <div class="marquee-track reverse" id="track2">
-          <span class="logo-tile"><img src="https://logo.clearbit.com/aramco.com?size=200" alt="Aramco" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Aramco</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/petromin.com?size=200" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/sasco.com.sa?size=200" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/catrion.com?size=200" alt="Catrion" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Catrion</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/supermile.com.sa?size=200" alt="Super Mile" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Super Mile</b></span>
+          <span class="logo-tile is-text"><b class="lf">Aramco</b></span>
+          <span class="logo-tile"><img src="logos/petromin.png" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
+          <span class="logo-tile" style="background:#1F3A5F"><img src="logos/sasco.png" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
+          <span class="logo-tile is-text"><b class="lf">Catrion</b></span>
+          <span class="logo-tile is-text"><b class="lf">Super Mile</b></span>
           <span class="logo-tile is-text"><b class="lf">Titonka</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/swa.gov.sa?size=200" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/moenergy.gov.sa?size=200" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/mewa.gov.sa?size=200" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/zatca.gov.sa?size=200" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/misa.gov.sa?size=200" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/jeddah.gov.sa?size=200" alt="Jeddah Municipality" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Jeddah Municipality</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/aramco.com?size=200" alt="Aramco" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Aramco</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/petromin.com?size=200" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/sasco.com.sa?size=200" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/catrion.com?size=200" alt="Catrion" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Catrion</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/supermile.com.sa?size=200" alt="Super Mile" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Super Mile</b></span>
+          <span class="logo-tile"><img src="logos/swa.png" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
+          <span class="logo-tile"><img src="logos/moenergy.svg" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
+          <span class="logo-tile"><img src="logos/mewa.png" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
+          <span class="logo-tile"><img src="logos/zatca.svg" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
+          <span class="logo-tile"><img src="logos/misa.svg" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
+          <span class="logo-tile is-text"><b class="lf">Jeddah Municipality</b></span>
+          <span class="logo-tile is-text"><b class="lf">Aramco</b></span>
+          <span class="logo-tile"><img src="logos/petromin.png" alt="Petromin" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Petromin</b></span>
+          <span class="logo-tile" style="background:#1F3A5F"><img src="logos/sasco.png" alt="SASCO" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">SASCO</b></span>
+          <span class="logo-tile is-text"><b class="lf">Catrion</b></span>
+          <span class="logo-tile is-text"><b class="lf">Super Mile</b></span>
           <span class="logo-tile is-text"><b class="lf">Titonka</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/swa.gov.sa?size=200" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/moenergy.gov.sa?size=200" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/mewa.gov.sa?size=200" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/zatca.gov.sa?size=200" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/misa.gov.sa?size=200" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
-          <span class="logo-tile"><img src="https://logo.clearbit.com/jeddah.gov.sa?size=200" alt="Jeddah Municipality" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Jeddah Municipality</b></span>
+          <span class="logo-tile"><img src="logos/swa.png" alt="Saudi Water Authority" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Saudi Water Authority</b></span>
+          <span class="logo-tile"><img src="logos/moenergy.svg" alt="Ministry of Energy" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Energy</b></span>
+          <span class="logo-tile"><img src="logos/mewa.png" alt="MEWA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">MEWA</b></span>
+          <span class="logo-tile"><img src="logos/zatca.svg" alt="ZATCA" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">ZATCA</b></span>
+          <span class="logo-tile"><img src="logos/misa.svg" alt="Ministry of Investment" loading="lazy" onerror="this.parentElement.classList.add('is-text');this.remove()"><b class="lf">Ministry of Investment</b></span>
+          <span class="logo-tile is-text"><b class="lf">Jeddah Municipality</b></span>
         </div>
       </div>
     </div>
@@ -1079,10 +1028,6 @@
         jira_title:    'Jira Automation Hub',
         jira_desc:     'Daily project status reports auto-generated from Jira boards and dispatched via Microsoft Outlook — no friction, no manual pull. PM intelligence on autopilot.',
         jira_status:   '🟢 Active · Saving 3hr/week',
-        gov_title:     'Governance Engines',
-        zimam_desc:    'Executive audit dashboard — real-time governance visibility',
-        hubeat_desc:   'Gathering logistics hub — optimized fleet dispatch &amp; tracking',
-        rems_desc:     'Deep security code scan — OWASP compliance engine',
         marquee_label: "Trusted by Saudi Arabia's Largest Organizations",
         story_heading: 'The 500% Fleet Scale — Rased Sprint',
         phase1_num:    'Phase 01',
@@ -1137,10 +1082,6 @@
         jira_title:    'مركز أتمتة Jira',
         jira_desc:     'تقارير حالة المشروع تُولَّد تلقائيًا من لوحات Jira وتُرسَل عبر Microsoft Outlook — بدون تدخل يدوي. ذكاء إداري على الطيار الآلي.',
         jira_status:   '🟢 نشط · يوفر 3 ساعات أسبوعيًا',
-        gov_title:     'محركات الحوكمة',
-        zimam_desc:    'لوحة مراجعة تنفيذية — رؤية حوكمة فورية',
-        hubeat_desc:   'مركز لوجستيات التجمعات — إرسال أسطول محسّن وتتبع دقيق',
-        rems_desc:     'فحص أمني عميق للكود — محرك امتثال OWASP',
         marquee_label: 'موثوق به من كبرى منظمات المملكة العربية السعودية',
         story_heading: 'تضخيم الأسطول 500% — سبرينت راصد',
         phase1_num:    'المرحلة الأولى',
