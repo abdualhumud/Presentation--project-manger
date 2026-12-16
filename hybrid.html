@@ -120,6 +120,7 @@
       overflow: hidden;
       box-shadow: 0 4px 24px rgba(0,0,0,0.45);
     }
+    [dir="rtl"] #lang-toggle { right: auto; left: 1.5rem; }
     #lang-toggle button {
       background: transparent;
       border: none;
@@ -196,6 +197,12 @@
     }
     .topbar-nav a:hover { color: var(--chrome-l); }
     @media(max-width:768px) { .topbar-nav { display: none; } }
+    @media(max-width:640px) {
+      .brand-sub { display: none; }
+      #lang-toggle { top: .8rem; right: 1rem; }
+      [dir="rtl"] #lang-toggle { right: auto; left: 1rem; }
+      #lang-toggle button { padding: .36rem .85rem; }
+    }
 
     /* ═══════════════════════════════════════════════════════════════
        HERO
@@ -976,7 +983,7 @@
   <header id="topbar">
     <a class="brand" href="#">
       <div class="brand-ring"></div>
-      <span class="brand-text">Abdulrahman · Hybrid Executive</span>
+      <span class="brand-text">Abdulrahman<span class="brand-sub"> · Hybrid Executive</span></span>
     </a>
     <nav>
       <ul class="topbar-nav">
