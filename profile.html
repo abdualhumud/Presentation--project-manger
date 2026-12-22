@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبدالرحمن الحمود · Abdulrahman Alhumud</title>
+<meta name="description" content="عبدالرحمن الحمود — مدير مشاريع أول ومدير منتجات (PMP®) في المنتجات الحكومية والتحول الرقمي.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Reem+Kufi:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1220; --bg2:#0f1a2e; --card:#121f36; --line:#1f2f4d;
+  --ink:#eef2f8; --muted:#9aa8c0; --dim:#6b7a95;
+  --gold:#d8b46a; --gold2:#f0d79c; --teal:#3cc8b4; --blue:#5b8cff;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic','Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden}
+html[lang=en] body{font-family:'Inter','IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.65}
+html[lang=ar] [data-l=en], html[lang=en] [data-l=ar]{display:none!important}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.num,.badge strong{font-family:"Inter",sans-serif;font-feature-settings:"tnum";direction:ltr;unicode-bidi:isolate}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.3s;border-bottom:1px solid transparent}
+nav.s{background:rgba(11,18,32,.85);backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-weight:700;display:flex;align-items:center;gap:10px}
+.brand b{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),#a9843e);color:#1a1405;font-family:Inter;font-size:13px}
+.links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--gold2)}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font:600 13px Inter;cursor:pointer}
+.lang:hover{border-color:var(--gold)}
+@media(max-width:900px){.links{display:none}}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:110px 0 60px}
+.hero:before{content:"";position:absolute;inset:0;background:
+  radial-gradient(700px 420px at 85% 20%,rgba(216,180,106,.14),transparent 60%),
+  radial-gradient(600px 400px at 10% 80%,rgba(60,200,180,.10),transparent 60%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--gold2);border:1px solid rgba(216,180,106,.35);background:rgba(216,180,106,.08);padding:6px 14px;border-radius:999px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(60,200,180,.2)}
+h1{font-size:clamp(40px,6vw,72px);line-height:1.15;margin:22px 0 10px;font-weight:700;letter-spacing:-.5px}
+h1 span{background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:clamp(17px,2vw,21px);color:var(--muted);margin-bottom:22px}
+.lead{font-size:17px;color:#c9d3e3;max-width:620px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:12px;font-weight:600;font-size:15px;transition:.2s;display:inline-flex;gap:8px;align-items:center}
+.btn.p{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(216,180,106,.3)}
+.btn.g{border:1px solid var(--line);background:var(--card)}
+.btn.g:hover{border-color:var(--gold)}
+.photo{position:relative;justify-self:center}
+.photo .ring{width:min(360px,80vw);aspect-ratio:1;border-radius:32px;padding:3px;background:linear-gradient(140deg,var(--gold),transparent 40%,var(--teal));transform:rotate(-3deg)}
+.photo .ring div{width:100%;height:100%;border-radius:30px;overflow:hidden;background:var(--card);transform:rotate(3deg);display:grid;place-items:center}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .ph{font:800 84px Inter;color:var(--gold);display:none}
+.badge{position:absolute;background:rgba(18,31,54,.92);border:1px solid var(--line);backdrop-filter:blur(10px);border-radius:14px;padding:10px 14px;font-size:13px;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.badge strong{display:block;font:800 20px Inter;color:var(--gold2)}
+.badge.a{top:8%;inset-inline-start:-34px}.badge.b{bottom:6%;inset-inline-end:-30px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.photo{order:-1}.badge.a{inset-inline-start:-8px}.badge.b{inset-inline-end:-8px}}
+
+/* stats strip */
+.stats{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--bg2);margin-top:-10px;position:relative}
+.stat{padding:24px 16px;text-align:center;border-inline-start:1px solid var(--line)}
+.stat:first-child{border:0}
+.stat b{display:block;font:800 30px Inter;color:var(--ink)}
+.stat b em{font-style:normal;color:var(--gold)}
+.stat span{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}.stat:nth-child(4){border:0}.stat:nth-child(n+4){border-top:1px solid var(--line)}}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}.stat{border:0!important;border-top:1px solid var(--line)!important}.stat:nth-child(-n+2){border-top:0!important}}
+
+/* sections */
+section{padding:100px 0}
+.sh{margin-bottom:46px;max-width:720px}
+.tag{font:600 12px Inter;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.25;margin:10px 0 12px}
+.sh p{color:var(--muted);font-size:16.5px}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
+.about p{color:#c9d3e3;font-size:17px;margin-bottom:16px}
+.facts{display:grid;gap:12px}
+.fact{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.fact .ic{font-size:20px;line-height:1.4}
+.fact small{display:block;color:var(--dim);font-size:12.5px}
+@media(max-width:900px){.about{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{position:relative;padding-inline-start:34px}
+.tl:before{content:"";position:absolute;inset-inline-start:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--teal),var(--blue))}
+.ti{position:relative;margin-bottom:28px}
+.ti:before{content:"";position:absolute;inset-inline-start:-31px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.tc{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:26px 28px;transition:.25s}
+.tc:hover{border-color:rgba(216,180,106,.5);transform:translateY(-2px)}
+.th{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.th h3{font-size:21px}
+.yr{font:700 13px Inter;color:var(--gold2);background:rgba(216,180,106,.1);border:1px solid rgba(216,180,106,.3);padding:3px 12px;border-radius:999px}
+.co{color:var(--teal);font-size:14.5px;margin:4px 0 12px}
+.tc>p{color:#c9d3e3}
+.tc ul{list-style:none;margin-top:12px;display:grid;gap:8px}
+.tc li{position:relative;padding-inline-start:20px;color:#c9d3e3;font-size:15.5px}
+.tc li:before{content:"";position:absolute;inset-inline-start:0;top:.75em;width:8px;height:2px;background:var(--gold)}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.kpi{border:1px solid var(--line);border-radius:10px;padding:8px 14px;background:var(--bg2);font-size:13px;color:var(--muted)}
+.kpi b{font:800 17px Inter;color:var(--ink);margin-inline-end:6px}
+
+/* disciplines */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dc{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:30px;position:relative;overflow:hidden}
+.dc:after{content:"";position:absolute;inset:auto -40px -40px auto;width:140px;height:140px;border-radius:50%;background:var(--c);opacity:.10;filter:blur(10px)}
+.dc .ab{font:800 14px Inter;color:var(--c);letter-spacing:1px}
+.dc h3{font-size:22px;margin:6px 0 10px}
+.dc p{color:var(--muted);font-size:15.5px}
+.dc .row{display:flex;gap:18px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.dc .row b{display:block;font:800 22px Inter}
+.dc .row span{font-size:12.5px;color:var(--dim)}
+@media(max-width:900px){.cards3{grid-template-columns:1fr}}
+
+/* gov case studies */
+.gov{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.gc{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:26px}
+.gc .ent{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.gc .ent i{font-style:normal;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--bg2);border:1px solid var(--line);font-size:21px}
+.gc h3{font-size:18px}
+.gc .ent small{color:var(--teal);font-size:13px;display:block}
+.gc p{color:#c9d3e3;font-size:15px}
+.gc .imp{margin-top:12px;padding:10px 14px;border-radius:10px;background:rgba(60,200,180,.07);border:1px solid rgba(60,200,180,.22);font-size:14px;color:#bfeee6}
+@media(max-width:900px){.gov{grid-template-columns:1fr}}
+
+/* small grid */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.mini{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:20px}
+.mini h4{font-size:16px;margin-bottom:6px}
+.mini p{color:var(--muted);font-size:14px}
+.mini .chip{display:inline-block;font:600 11px Inter;color:var(--gold2);border:1px solid rgba(216,180,106,.3);border-radius:6px;padding:1px 8px;margin-bottom:10px}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+
+/* method */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+.step{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:22px 18px;position:relative}
+.step:before{counter-increment:s;content:"0" counter(s);font:800 28px Inter;color:rgba(216,180,106,.35);display:block;margin-bottom:6px}
+.step h4{font-size:16px;margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--muted)}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skb{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:24px}
+.skb h4{font-size:16px;margin-bottom:14px;color:var(--gold2)}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{font-size:13.5px;padding:6px 12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:#d4dceb}
+@media(max-width:900px){.sk{grid-template-columns:1fr}}
+
+/* clients */
+.wall{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.wall span{padding:12px 20px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-weight:600;color:#d4dceb;font-size:15px}
+.wall span.g{border-color:rgba(60,200,180,.3)}
+
+/* contact */
+.contact{text-align:center;border:1px solid var(--line);border-radius:28px;padding:60px 24px;background:
+ radial-gradient(500px 260px at 50% 0%,rgba(216,180,106,.14),transparent 70%),var(--card)}
+.contact h2{margin-bottom:10px}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 30px}
+.cl{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.cl a{display:flex;align-items:center;gap:10px;padding:14px 22px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);font:500 15px Inter;direction:ltr;transition:.2s}
+.cl a:hover{border-color:var(--gold);color:var(--gold2)}
+footer{padding:36px 0;text-align:center;color:var(--dim);font-size:13.5px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media print{nav,.cta{display:none}.rv{opacity:1;transform:none}section{padding:40px 0}}
+
+/* ===== artistic layer ===== */
+h1,h2{font-family:'Reem Kufi','IBM Plex Sans Arabic',serif;font-weight:700}
+html[lang=en] h1,html[lang=en] h2{font-family:'Playfair Display',Georgia,serif;letter-spacing:-.3px}
+h1{font-size:clamp(46px,7vw,86px)}
+#prog{position:fixed;top:0;inset-inline-start:0;height:3px;width:0;z-index:60;background:linear-gradient(90deg,var(--teal),var(--gold2),var(--gold))}
+.geo{position:absolute;inset:0;pointer-events:none;opacity:.07;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23d8b46a' stroke-width='1'%3E%3Cpath d='M60 0l17.6 42.4L120 60l-42.4 17.6L60 120l-17.6-42.4L0 60l42.4-17.6z'/%3E%3Crect x='30' y='30' width='60' height='60' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='16'/%3E%3C/g%3E%3C/svg%3E");
+ -webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%)}
+.glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;left:0;top:0;
+ background:radial-gradient(circle,rgba(216,180,106,.07),transparent 60%);transform:translate(-50%,-50%);transition:opacity .3s}
+.rot{display:inline-block;color:var(--gold2);min-width:2ch}
+.rot.out{animation:rout .35s forwards}.rot.in{animation:rin .45s forwards}
+@keyframes rout{to{opacity:0;transform:translateY(-8px)}}@keyframes rin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.photo .ring{animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:rotate(-3deg) translateY(-10px)}}
+.orbit{position:absolute;inset:-34px;border:1px dashed rgba(216,180,106,.28);border-radius:50%;animation:spin 40s linear infinite;pointer-events:none}
+.orbit:after{content:"";position:absolute;top:12%;left:8%;width:10px;height:10px;border-radius:50%;background:var(--teal);box-shadow:0 0 14px var(--teal)}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* chapter numerals in timeline */
+.tc{position:relative;overflow:hidden}
+.tc .big{position:absolute;inset-inline-end:18px;bottom:-26px;font:800 120px 'Playfair Display',serif;color:transparent;-webkit-text-stroke:1px rgba(216,180,106,.16);pointer-events:none;line-height:1}
+.tc>*:not(.big){position:relative}
+.ch{font:600 12px Inter;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+/* quote */
+.quote{padding:90px 0;text-align:center;position:relative}
+.quote blockquote{font-family:'Reem Kufi',serif;font-size:clamp(24px,3.4vw,40px);line-height:1.5;max-width:900px;margin:0 auto;color:var(--ink)}
+html[lang=en] .quote blockquote{font-family:'Playfair Display',serif;font-style:italic}
+.quote blockquote em{font-style:normal;color:var(--gold2)}
+.quote cite{display:block;margin-top:18px;color:var(--dim);font-style:normal;font-size:14px}
+.quote .q{font:700 120px 'Playfair Display',serif;color:rgba(216,180,106,.2);line-height:.5;display:block;height:50px}
+/* achievements hall */
+.hall{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ach{position:relative;border-radius:var(--r);padding:26px 22px;background:linear-gradient(160deg,rgba(216,180,106,.10),rgba(18,31,54,.6) 40%);border:1px solid rgba(216,180,106,.22);transition:.3s;overflow:hidden}
+.ach:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.ach .medal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:radial-gradient(circle at 30% 30%,#f6e3b4,#b98f43);box-shadow:0 0 0 4px rgba(216,180,106,.15);margin-bottom:16px}
+.ach b{display:block;font:800 30px Inter;color:var(--gold2);direction:ltr;unicode-bidi:isolate;text-align:start}
+.ach h4{font-size:16px;margin:4px 0 6px}
+.ach p{font-size:13.5px;color:var(--muted)}
+.ach .yr2{position:absolute;top:18px;inset-inline-end:18px;font:600 11px Inter;color:var(--dim)}
+@media(max-width:1000px){.hall{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.hall{grid-template-columns:1fr}}
+/* marquee */
+.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marq .wall{flex-wrap:nowrap;width:max-content;animation:mq 45s linear infinite;justify-content:flex-start}
+.marq:hover .wall{animation-play-state:paused}
+html[dir=rtl] .marq .wall{animation-name:mqr}
+@keyframes mq{to{transform:translateX(-50%)}}@keyframes mqr{to{transform:translateX(50%)}}
+.wall span{white-space:nowrap}
+.wall .dup{display:contents}
+section,header,footer,.wrap{position:relative;z-index:1}
+html,body{overflow-x:clip}.hero{overflow:hidden}
+@media(max-width:600px){.orbit{inset:-12px}}
+@media (prefers-reduced-motion:reduce){.photo .ring,.orbit,.marq .wall{animation:none}.marq .wall{flex-wrap:wrap;width:auto;justify-content:center}}
+</style>
+</head>
+<body>
+
+<div id="prog"></div><div class="glow" id="glow"></div>
+<nav id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><b>AA</b><span data-l="ar">عبدالرحمن الحمود</span><span data-l="en">Abdulrahman Alhumud</span></a>
+    <div class="links">
+      <a href="#about"><span data-l="ar">نبذة</span><span data-l="en">About</span></a>
+      <a href="#experience"><span data-l="ar">الخبرات</span><span data-l="en">Experience</span></a>
+      <a href="#achievements"><span data-l="ar">الإنجازات</span><span data-l="en">Achievements</span></a>
+      <a href="#gov"><span data-l="ar">المشاريع الحكومية</span><span data-l="en">Government work</span></a>
+      <a href="#systems"><span data-l="ar">الأنظمة</span><span data-l="en">Systems</span></a>
+      <a href="#skills"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></a>
+      <a href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a>
+    </div>
+    <button class="lang" id="lang" aria-label="Switch language">EN</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="geo"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><i></i><span data-l="ar">متاح لأدوار قيادة المشاريع والمنتجات</span><span data-l="en">Open to project &amp; product leadership roles</span></span>
+        <h1><span data-l="ar">عبدالرحمن <span>الحمود</span></span><span data-l="en">Abdulrahman <span>Alhumud</span></span></h1>
+        <div class="role"><span data-l="ar">أصنع الأثر في <span class="rot" data-w="المنتجات الحكومية|التحول الرقمي|قطاع الطاقة والمياه|الحوكمة وإدارة المحافظ">المنتجات الحكومية</span></span><span data-l="en">Building impact in <span class="rot" data-w="government products|digital transformation|energy &amp; water|portfolio governance">government products</span></span><br><span style="font-size:.85em;color:var(--dim)"><span data-l="ar">مدير مشاريع أول · مدير منتجات · PMP®</span><span data-l="en">Senior Project Manager · Product Manager · PMP®</span></span></div>
+        <p class="lead">
+          <span data-l="ar">أقود التحول الرقمي في القطاعات الاستهلاكية والمؤسسية والحكومية (B2C · B2B · B2G) — من إطلاق منتج تصدّر متجر التطبيقات، إلى إنقاذ منصة متعثرة وترحيلها إلى Google Cloud، وصولًا إلى بناء حلول تشغيلية لأهم الجهات الحكومية في المملكة.</span>
+          <span data-l="en">I lead digital transformation across B2C, B2B and B2G — from launching a product that hit #1 on the App Store, to turning around a struggling platform and migrating it to Google Cloud, to building operational solutions for the Kingdom's most critical government entities.</span>
+        </p>
+        <div class="cta">
+          <a class="btn p" href="#experience"><span data-l="ar">استعرض الخبرات ←</span><span data-l="en">View experience →</span></a>
+          <a class="btn g" href="#contact"><span data-l="ar">تواصل معي</span><span data-l="en">Get in touch</span></a>
+        </div>
+      </div>
+      <div class="photo">
+        <div class="orbit"></div><div class="ring"><div>
+          <img src="abdulrahman.png" alt="Abdulrahman Alhumud" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+          <span class="ph">AA</span>
+        </div></div>
+        <div class="badge a"><strong>4×</strong><span data-l="ar">نمو الإيرادات</span><span data-l="en">Revenue growth</span></div>
+        <div class="badge b"><strong>#1</strong><span data-l="ar">App Store · موجز</span><span data-l="en">App Store · Mojaz</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats rv">
+    <div class="stat"><b class="num" data-c="4">4<em>×</em></b><span data-l="ar">نمو الإيرادات</span><span data-l="en">Revenue growth</span></div>
+    <div class="stat"><b class="num">380<em>+</em></b><span data-l="ar">عميل مؤسسي</span><span data-l="en">Enterprise clients</span></div>
+    <div class="stat"><b class="num">45</b><span data-l="ar">عضو فريق</span><span data-l="en">Team members</span></div>
+    <div class="stat"><b class="num">5<em>/</em>12</b><span data-l="ar">منتجات / خدمات</span><span data-l="en">Products / services</span></div>
+    <div class="stat"><b class="num">90<em>%</em></b><span data-l="ar">تسليم في الوقت</span><span data-l="en">On-time delivery</span></div>
+    <div class="stat"><b class="num">55<em>+</em></b><span data-l="ar">عقد مُنفّذ</span><span data-l="en">Contracts delivered</span></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <div class="tag"><span data-l="ar">نبذة</span><span data-l="en">About</span></div>
+      <h2><span data-l="ar">بين الهندسة والسوق.. أضمن أن يحصل كلاهما على ما يحتاجه</span><span data-l="en">Between engineering and the market — making sure both get what they need</span></h2>
+      <p><span data-l="ar">مدير مشاريع ومنتجات حاصل على شهادة PMP®، أجمع بين ثلاثة تخصصات نادرًا ما تجتمع: انضباط إدارة المشاريع والحوكمة، وحِرفة إدارة المنتج، وعقلية تطوير الأعمال والنمو.</span><span data-l="en">A PMP®-certified project and product manager combining three disciplines that rarely meet: PMO rigor and governance, product craft, and a business-development growth mindset.</span></p>
+      <p><span data-l="ar">خلال الفترة 2022–2025 أطلقت 5 منتجات و12 خدمة، وقدت فريقًا متعدد التخصصات من 45 عضوًا، وأدرت أكثر من 11 مجموعة من أصحاب المصلحة — من فرق البنية التحتية والأمن السيبراني إلى Google والجهات الحكومية — وحققت نموًا في الإيرادات بأربعة أضعاف.</span><span data-l="en">Between 2022 and 2025 I launched 5 products and 12 services, led a 45-member cross-functional team, managed 11+ stakeholder groups — from infrastructure and cybersecurity to Google and government entities — and delivered 4× revenue growth.</span></p>
+      <p><span data-l="ar">أبدأ دائمًا من فهم المشكلة قبل الحل، وأبني القرار على البيانات، وأتحقق بإثبات مفهوم قبل التوسع.</span><span data-l="en">I always start from the problem before the solution, base decisions on data, and validate with a proof of concept before scaling.</span></p>
+    </div>
+    <div class="facts rv">
+      <div class="fact"><span class="ic">🎓</span><div><small><span data-l="ar">الشهادة المهنية</span><span data-l="en">Certification</span></small><b>PMP® — Project Management Professional (PMI)</b></div></div>
+      <div class="fact"><span class="ic">☁️</span><div><small><span data-l="ar">السحابة</span><span data-l="en">Cloud</span></small><b><span data-l="ar">قيادة ترحيل كامل إلى Google Cloud (GCP)</span><span data-l="en">Led a full migration to Google Cloud (GCP)</span></b></div></div>
+      <div class="fact"><span class="ic">🏛️</span><div><small><span data-l="ar">القطاعات</span><span data-l="en">Sectors</span></small><b><span data-l="ar">حكومي · طاقة ومياه · نقل · مركبات</span><span data-l="en">Government · Energy &amp; Water · Transport · Automotive</span></b></div></div>
+      <div class="fact"><span class="ic">📍</span><div><small><span data-l="ar">الموقع</span><span data-l="en">Location</span></small><b><span data-l="ar">المملكة العربية السعودية</span><span data-l="en">Saudi Arabia</span></b></div></div>
+      <div class="fact"><span class="ic">🗣️</span><div><small><span data-l="ar">اللغات</span><span data-l="en">Languages</span></small><b><span data-l="ar">العربية · الإنجليزية</span><span data-l="en">Arabic · English</span></b></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCIPLINES -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">ثلاثة تخصصات</span><span data-l="en">Three disciplines</span></div>
+      <h2><span data-l="ar">إدارة مشاريع · إدارة منتجات · تطوير أعمال</span><span data-l="en">Project · Product · Business Development</span></h2>
+    </div>
+    <div class="cards3">
+      <div class="dc rv" style="--c:var(--gold)">
+        <div class="ab">PM</div>
+        <h3><span data-l="ar">إدارة المشاريع</span><span data-l="en">Project Management</span></h3>
+        <p><span data-l="ar">تنفيذ قائم على الحوكمة وإطار PMBOK في كل مشروع، مع إدارة المخاطر وخرائط الاعتماديات وسجلات القرار.</span><span data-l="en">Governance-first delivery on a PMBOK framework, with risk management, dependency mapping and decision logs.</span></p>
+        <div class="row"><div><b class="num">90%</b><span data-l="ar">في الوقت</span><span data-l="en">On time</span></div><div><b class="num">40+</b><span data-l="ar">أمر شراء</span><span data-l="en">POs</span></div><div><b class="num">55+</b><span data-l="ar">عقد</span><span data-l="en">Contracts</span></div></div>
+      </div>
+      <div class="dc rv" style="--c:var(--teal)">
+        <div class="ab">PdM</div>
+        <h3><span data-l="ar">إدارة المنتجات</span><span data-l="en">Product Management</span></h3>
+        <p><span data-l="ar">ملكية كاملة لدورة حياة المنتج من الاكتشاف وتحليل السوق والمنافسين حتى الإطلاق وقياس الأثر.</span><span data-l="en">Full product-lifecycle ownership: discovery, market and competitor analysis, launch and impact measurement.</span></p>
+        <div class="row"><div><b class="num">#1</b><span>App Store</span></div><div><b class="num">5</b><span data-l="ar">منتجات</span><span data-l="en">Products</span></div><div><b class="num">25M+</b><span data-l="ar">ظهور</span><span data-l="en">Impressions</span></div></div>
+      </div>
+      <div class="dc rv" style="--c:var(--blue)">
+        <div class="ab">BD</div>
+        <h3><span data-l="ar">تطوير الأعمال</span><span data-l="en">Business Development</span></h3>
+        <p><span data-l="ar">بناء شراكات استراتيجية مع جهات حكومية وشركات طاقة كبرى، تُترجم إلى عقود وإيرادات فعلية.</span><span data-l="en">Strategic partnerships with government entities and major energy players that translate into contracts and revenue.</span></p>
+        <div class="row"><div><b class="num">4×</b><span data-l="ar">إيرادات</span><span data-l="en">Revenue</span></div><div><b class="num">380+</b><span data-l="ar">عميل</span><span data-l="en">Clients</span></div><div><b class="num">500%</b><span data-l="ar">نمو الأسطول</span><span data-l="en">Fleet growth</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">المسيرة المهنية</span><span data-l="en">Career journey</span></div>
+      <h2><span data-l="ar">رحلة الأثر 2022 – 2025</span><span data-l="en">The evolution of impact, 2022 – 2025</span></h2>
+      <p><span data-l="ar">أربع مراحل، من سرعة الإطلاق إلى قيادة محفظة كاملة على مستوى المؤسسة.</span><span data-l="en">Four phases — from launch velocity to leading a full enterprise portfolio.</span></p>
+    </div>
+    <div class="tl">
+      <div class="ti rv"><div class="tc"><span class="big">2025</span><div class="ch"><span data-l="ar">الفصل الرابع</span><span data-l="en">Chapter IV</span></div>
+        <div class="th"><h3><span data-l="ar">قيادة المحفظة والتوسع الاستراتيجي</span><span data-l="en">Strategic portfolio scaling</span></h3><span class="yr num">2025</span></div>
+        <div class="co"><span data-l="ar">راصد · مدير مشاريع أول / مدير منتجات</span><span data-l="en">Rased · Senior Project Manager / Product Manager</span></div>
+        <p><span data-l="ar">الانتقال من التعافي إلى التحول: قيادة محفظة كاملة تخدم القطاعات الثلاثة B2C و B2B و B2G بالتوازي مع توسيع المنتجات والخدمات والفريق.</span><span data-l="en">From turnaround to transformation: leading a full portfolio across B2C, B2B and B2G while scaling products, services and the team in parallel.</span></p>
+        <ul>
+          <li><span data-l="ar">تحقيق نمو في الإيرادات بأربعة أضعاف وتوسيع قاعدة العملاء إلى أكثر من 380 عميلًا مؤسسيًا وحكوميًا.</span><span data-l="en">Delivered 4× revenue growth and grew the base to 380+ enterprise and government clients.</span></li>
+          <li><span data-l="ar">إطلاق 4 منتجات و8 خدمات مبنية على تحليل سلوك أكثر من 1,000 عميل، بفريق متعدد التخصصات من 45 عضوًا.</span><span data-l="en">Launched 4 products and 8 services built on the behaviour of 1,000+ customers, with a 45-member cross-functional team.</span></li>
+          <li><span data-l="ar">إطلاق لوحة الحوكمة التنفيذية «زمام» وإتمام تدقيق الأمان لنظام REMS وفق معايير OWASP.</span><span data-l="en">Launched the Zimam executive governance dashboard and completed the OWASP security audit of REMS.</span></li>
+          <li><span data-l="ar">أتمتة لوحات المتابعة وتقارير Jira باستخدام Vibe Coding ووكلاء ذكاء اصطناعي، مما خفّض تكاليف الإنتاج.</span><span data-l="en">Automated dashboards and Jira reporting with Vibe Coding and autonomous AI agents, cutting production costs.</span></li>
+        </ul>
+        <div class="kpis"><span class="kpi"><b class="num">4×</b><span data-l="ar">إيرادات</span><span data-l="en">revenue</span></span><span class="kpi"><b class="num">380+</b><span data-l="ar">عميل</span><span data-l="en">clients</span></span><span class="kpi"><b class="num">90%</b><span data-l="ar">تسليم في الوقت</span><span data-l="en">on-time</span></span><span class="kpi"><b class="num">45</b><span data-l="ar">عضو</span><span data-l="en">team</span></span></div>
+      </div></div>
+
+      <div class="ti rv"><div class="tc"><span class="big">2024</span><div class="ch"><span data-l="ar">الفصل الثالث</span><span data-l="en">Chapter III</span></div>
+        <div class="th"><h3><span data-l="ar">القفزة: الترحيل السحابي والابتكار</span><span data-l="en">The leap: cloud migration &amp; innovation</span></h3><span class="yr num">2024</span></div>
+        <div class="co"><span data-l="ar">راصد · مدير مشاريع</span><span data-l="en">Rased · Project Manager</span></div>
+        <p><span data-l="ar">بعد استعادة الاستقرار، الانتقال إلى الهجوم: قيادة ترحيل كامل إلى Google Cloud وإطلاق منظومة منتجات رقمية جديدة.</span><span data-l="en">With stability restored, going on offense: leading a full migration to Google Cloud and launching a new suite of digital products.</span></p>
+        <ul>
+          <li><span data-l="ar">قيادة ترحيل شامل إلى GCP دون توقف للخدمة وباستمرارية كاملة، بالتنسيق مع فريق Google والاستضافة الخارجية.</span><span data-l="en">Led an end-to-end GCP migration with zero downtime, coordinating with Google and external hosting teams.</span></li>
+          <li><span data-l="ar">إطلاق المنتج الرئيسي في موعده وضمن الميزانية، مع 4 خدمات داعمة.</span><span data-l="en">Shipped the flagship product on schedule and within budget, plus 4 supporting services.</span></li>
+          <li><span data-l="ar">توسيع دائرة أصحاب المصلحة لتشمل الشؤون القانونية والمشتريات والمالية والتسويق.</span><span data-l="en">Expanded the stakeholder circle to Legal, Procurement, Finance and Marketing.</span></li>
+          <li><span data-l="ar">تحليل تنافسي موسّع (تقني وتشغيلي) لمنافسين محليين وعالميين، أسهم في ست قرارات استراتيجية وجّهت مسار المنتج.</span><span data-l="en">Ran a deep technical and operational competitor analysis (local and global) that shaped six strategic product decisions.</span></li>
+        </ul>
+        <div class="kpis"><span class="kpi"><b class="num">100%</b><span data-l="ar">جاهزية سحابية</span><span data-l="en">cloud readiness</span></span><span class="kpi"><b class="num">95%</b><span data-l="ar">تسليم المنتج</span><span data-l="en">product delivery</span></span><span class="kpi"><b class="num">88%</b><span data-l="ar">تبنّي الخدمات</span><span data-l="en">service adoption</span></span></div>
+      </div></div>
+
+      <div class="ti rv"><div class="tc"><span class="big">2023</span><div class="ch"><span data-l="ar">الفصل الثاني</span><span data-l="en">Chapter II</span></div>
+        <div class="th"><h3><span data-l="ar">التحوّل: إدارة أزمة وحوكمة</span><span data-l="en">The turnaround: crisis &amp; governance</span></h3><span class="yr num">2023</span></div>
+        <div class="co"><span data-l="ar">راصد · مدير مشاريع</span><span data-l="en">Rased · Project Manager</span></div>
+        <p><span data-l="ar">استلام وضع حرج: ديون تقنية متراكمة، وفريق غير متوائم، وثقة متراجعة من أصحاب المصلحة — وتطبيق أطر حوكمة PMO لاستعادة التعافي الكامل.</span><span data-l="en">Inherited a critical situation — legacy technical debt, team misalignment and eroding stakeholder trust — and applied PMO governance to drive a full recovery.</span></p>
+        <ul>
+          <li><span data-l="ar">تأسيس حوكمة PMO: ملكية واضحة، ومسارات تصعيد، وسجلات قرار.</span><span data-l="en">Instituted PMO governance: clear ownership, escalation paths and decision logs.</span></li>
+          <li><span data-l="ar">إعادة بناء إيقاع السبرنت والمراجعات وخرائط الاعتماديات، واستعادة الموثوقية التقنية عبر تحليل الأسباب الجذرية.</span><span data-l="en">Rebuilt sprint cadence, retrospectives and dependency maps; restored reliability through root-cause analysis.</span></li>
+          <li><span data-l="ar">إعادة مواءمة فريق من 20 عضوًا حول OKRs ومعالم تسليم مشتركة، والتنسيق بين 7 فرق: البنية التحتية، الأمن السيبراني، التطبيقات، قواعد البيانات، التقنية، المبيعات، وخدمة العملاء.</span><span data-l="en">Re-aligned a 20-member team around shared OKRs and milestones, coordinating 7 teams: infrastructure, cybersecurity, application, database, technical, sales and customer service.</span></li>
+          <li><span data-l="ar">قيادة توسع تشغيلي بنمو 500% في أسطول المركبات، وإطلاق منصة HubEat للوجستيات على GCP.</span><span data-l="en">Drove a 500% vehicle-fleet expansion and shipped the HubEat logistics platform on GCP.</span></li>
+        </ul>
+        <div class="kpis"><span class="kpi"><b class="num">20</b><span data-l="ar">عضو</span><span data-l="en">members</span></span><span class="kpi"><b class="num">7</b><span data-l="ar">فرق</span><span data-l="en">teams</span></span><span class="kpi"><b class="num">500%</b><span data-l="ar">نمو الأسطول</span><span data-l="en">fleet growth</span></span></div>
+      </div></div>
+
+      <div class="ti rv"><div class="tc"><span class="big">2022</span><div class="ch"><span data-l="ar">الفصل الأول</span><span data-l="en">Chapter I</span></div>
+        <div class="th"><h3><span data-l="ar">السبرنت: إطلاق «موجز» ودخول سوق السيارات</span><span data-l="en">The sprint: launching Mojaz in the automotive market</span></h3><span class="yr num">2022</span></div>
+        <div class="co"><span data-l="ar">موجز · منتج استهلاكي (B2C)</span><span data-l="en">Mojaz · Consumer product (B2C)</span></div>
+        <p><span data-l="ar">قيادة إطلاق سريع لمنتج استهلاكي في سوق فحص المركبات السعودي، تصدّر متجر التطبيقات خلال أربعة أشهر.</span><span data-l="en">Led a high-velocity consumer launch in the Saudi vehicle-inspection market, reaching #1 on the App Store within four months.</span></p>
+        <ul>
+          <li><span data-l="ar">تحليل سلوكي لأكثر من 800 عميل لفهم دوافع الاستخدام ونقاط الاحتكاك في رحلة الإعداد.</span><span data-l="en">Behavioural analysis of 800+ customers to understand motivations and onboarding friction.</span></li>
+          <li><span data-l="ar">حملات تسويقية وتطوير أعمال بالتكامل مع مؤثرين ومعارض سيارات حققت أكثر من 25 مليون ظهور.</span><span data-l="en">Marketing and BD campaigns with influencers and car dealerships generating 25M+ impressions.</span></li>
+          <li><span data-l="ar">نمو التنزيلات بأكثر من 250% والوصول للمركز الأول في App Store بالسعودية.</span><span data-l="en">Grew downloads by 250%+ and reached #1 on the Saudi App Store.</span></li>
+          <li><span data-l="ar">بناء منظومة CRM موحّدة (Odoo و Zoho عبر OAuth 2.0 على Vercel) وتوقيع أول شراكة كبرى مع بترومين.</span><span data-l="en">Built a unified CRM stack (Odoo &amp; Zoho via OAuth 2.0 on Vercel) and closed the first major partnership with Petromin.</span></li>
+        </ul>
+        <div class="kpis"><span class="kpi"><b class="num">#1</b>App Store</span><span class="kpi"><b class="num">250%</b><span data-l="ar">تنزيلات</span><span data-l="en">downloads</span></span><span class="kpi"><b class="num">25M+</b><span data-l="ar">ظهور</span><span data-l="en">impressions</span></span></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<div class="quote alt"><div class="wrap rv">
+  <span class="q">“</span>
+  <blockquote><span data-l="ar">المنتج الجيد يبدأ من <em>فهم المشكلة</em> قبل الحل.. والصفقات تُبنى على <em>الثقة</em>، والأرقام تُبنى على <em>التنفيذ</em>.</span><span data-l="en">A good product starts by <em>understanding the problem</em> before the solution. Deals are built on <em>trust</em>; numbers are built on <em>execution</em>.</span></blockquote>
+  <cite><span data-l="ar">— عبدالرحمن الحمود</span><span data-l="en">— Abdulrahman Alhumud</span></cite>
+</div></div>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">قاعة الإنجازات</span><span data-l="en">Hall of achievements</span></div>
+      <h2><span data-l="ar">إنجازات تُروى بالأرقام</span><span data-l="en">Achievements told in numbers</span></h2>
+      <p><span data-l="ar">محطات فارقة صنعت الفرق في كل مرحلة من المسيرة.</span><span data-l="en">Milestones that made the difference at every stage of the journey.</span></p>
+    </div>
+    <div class="hall">
+      <div class="ach rv"><span class="yr2">2022</span><div class="medal">🏆</div><b>#1</b><h4><span data-l="ar">المركز الأول في App Store</span><span data-l="en">#1 on the App Store</span></h4><p><span data-l="ar">تطبيق «موجز» تصدّر المتجر في السعودية خلال 4 أشهر من الإطلاق.</span><span data-l="en">Mojaz topped the Saudi App Store within 4 months of launch.</span></p></div>
+      <div class="ach rv"><span class="yr2">2025</span><div class="medal">📈</div><b>4×</b><h4><span data-l="ar">نمو الإيرادات أربعة أضعاف</span><span data-l="en">4× revenue growth</span></h4><p><span data-l="ar">عبر المحفظة كاملة في القطاعات الثلاثة B2C و B2B و B2G.</span><span data-l="en">Across the full portfolio in B2C, B2B and B2G.</span></p></div>
+      <div class="ach rv"><span class="yr2">2023</span><div class="medal">🚚</div><b>500%</b><h4><span data-l="ar">نمو أسطول المركبات</span><span data-l="en">Vehicle-fleet growth</span></h4><p><span data-l="ar">أكبر توسع تشغيلي في المحفظة عبر صفقات استراتيجية ولوجستية.</span><span data-l="en">The portfolio's largest operational scale-up through strategic logistics deals.</span></p></div>
+      <div class="ach rv"><span class="yr2">2024</span><div class="medal">☁️</div><b>0</b><h4><span data-l="ar">صفر توقف في الترحيل السحابي</span><span data-l="en">Zero-downtime cloud migration</span></h4><p><span data-l="ar">ترحيل شامل إلى Google Cloud مع استمرارية كاملة للخدمة.</span><span data-l="en">End-to-end migration to Google Cloud with full service continuity.</span></p></div>
+      <div class="ach rv"><span class="yr2">B2G</span><div class="medal">🏛️</div><b>2</b><h4><span data-l="ar">الفوز بكراستي منافسة حكومية</span><span data-l="en">Two government tenders won</span></h4><p><span data-l="ar">بحل حوكمة لوجستيات الصهاريج للهيئة السعودية للمياه.</span><span data-l="en">With the water-tanker governance solution for the Saudi Water Authority.</span></p></div>
+      <div class="ach rv"><span class="yr2">2022–25</span><div class="medal">🚀</div><b>5 · 12</b><h4><span data-l="ar">منتجات وخدمات أُطلقت</span><span data-l="en">Products &amp; services launched</span></h4><p><span data-l="ar">5 منتجات و12 خدمة جديدة مبنية على سلوك أكثر من 1,000 عميل.</span><span data-l="en">5 products and 12 new services built on the behaviour of 1,000+ customers.</span></p></div>
+      <div class="ach rv"><span class="yr2">2025</span><div class="medal">🛡️</div><b>100%</b><h4><span data-l="ar">امتثال وأمان</span><span data-l="en">Compliance &amp; security</span></h4><p><span data-l="ar">اجتياز تدقيق OWASP لنظام REMS دون حوادث أمنية.</span><span data-l="en">REMS passed its OWASP audit with zero security incidents.</span></p></div>
+      <div class="ach rv"><span class="yr2">2022</span><div class="medal">📣</div><b>25M+</b><h4><span data-l="ar">ظهور تسويقي</span><span data-l="en">Campaign impressions</span></h4><p><span data-l="ar">حملات مع مؤثرين ومعارض سيارات رفعت التنزيلات 250%.</span><span data-l="en">Campaigns with influencers and dealerships that lifted downloads 250%.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GOVERNMENT -->
+<section id="gov" class="alt">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">المشاريع الحكومية</span><span data-l="en">Government portfolio</span></div>
+      <h2><span data-l="ar">حلول مخصّصة لأهم الجهات في المملكة</span><span data-l="en">Custom solutions for the Kingdom's critical entities</span></h2>
+      <p><span data-l="ar">كل مشروع يبدأ بفهم الاحتياج الفعلي للجهة ومشغّلها الميداني، وينتهي بأثر قابل للقياس.</span><span data-l="en">Each engagement starts with the entity's real need and its field operators, and ends with measurable impact.</span></p>
+    </div>
+    <div class="gov">
+      <div class="gc rv"><div class="ent"><i>💧</i><div><h3><span data-l="ar">حوكمة لوجستيات صهاريج المياه</span><span data-l="en">Water-tanker logistics governance</span></h3><small><span data-l="ar">الهيئة السعودية للمياه</span><span data-l="en">Saudi Water Authority</span></small></div></div>
+        <p><span data-l="ar">تصميم حل لأتمتة وحوكمة تتبّع صهاريج المياه بلوحات متابعة ومسارات عمل يومية، بدل المتابعة اليدوية محدودة الرؤية.</span><span data-l="en">Designed a solution automating and governing water-tanker tracking with dashboards and daily workflows, replacing low-visibility manual follow-up.</span></p>
+        <div class="imp"><span data-l="ar">الأثر: المساهمة في الفوز بكراستي منافسة ورفع جاهزية الحل للتوسع.</span><span data-l="en">Impact: helped win two competitive tenders and readied the solution to scale.</span></div></div>
+      <div class="gc rv"><div class="ent"><i>🌿</i><div><h3><span data-l="ar">«حافظ» — إدارة عمليات المراقبين</span><span data-l="en">Hafez — field-inspector operations</span></h3><small><span data-l="ar">وزارة البيئة والمياه والزراعة</span><span data-l="en">MEWA</span></small></div></div>
+        <p><span data-l="ar">نظام موحّد للمهام اليومية والتقارير وسير العمل الميداني للمراقبين، بعد توثيق سير العمل القائم وفجوات المتابعة.</span><span data-l="en">A unified system for inspectors' daily tasks, reports and field workflows, built after mapping existing workflows and follow-up gaps.</span></p>
+        <div class="imp"><span data-l="ar">الأثر: تنظيم العمل الميداني وتقليل الجهد التشغيلي على المراقبين والمشرفين.</span><span data-l="en">Impact: organised field work and reduced operational load on inspectors and supervisors.</span></div></div>
+      <div class="gc rv"><div class="ent"><i>⚡</i><div><h3><span data-l="ar">إثبات مفهوم (POC) للمركبات</span><span data-l="en">Vehicle proof of concept</span></h3><small><span data-l="ar">وزارة الطاقة</span><span data-l="en">Ministry of Energy</span></small></div></div>
+        <p><span data-l="ar">تجربة محدودة بمعايير قياس واضحة على المركبات الشخصية للتحقق من الجدوى التقنية والتشغيلية، ضمن منصة تغطي ثلاثة قطاعات طاقة.</span><span data-l="en">A scoped pilot on private vehicles with clear success metrics to validate technical and operational fit, within a platform spanning three energy sectors.</span></p>
+        <div class="imp"><span data-l="ar">الأثر: قرار توسع مبني على نتائج فعلية وتقليل مخاطر التنفيذ.</span><span data-l="en">Impact: a scale decision grounded in real results, with lower delivery risk.</span></div></div>
+      <div class="gc rv"><div class="ent"><i>🚰</i><div><h3><span data-l="ar">الرصد والرقابة على الصهاريج</span><span data-l="en">Tanker monitoring &amp; control</span></h3><small><span data-l="ar">قطاع المياه · أمانة جدة</span><span data-l="en">Water sector · Jeddah Municipality</span></small></div></div>
+        <p><span data-l="ar">منصة واحدة تغطي المياه الصالحة للشرب وغير الصالحة، واستخدامات مياه الصرف الصحي الخاصة بأمانة جدة.</span><span data-l="en">One platform covering potable and non-potable water, plus Jeddah Municipality's wastewater use cases.</span></p>
+        <div class="imp"><span data-l="ar">الأثر: توسيع حالات الاستخدام ضمن منصة موحّدة ورفع الرقابة التشغيلية.</span><span data-l="en">Impact: more use cases on one platform and stronger operational oversight.</span></div></div>
+    </div>
+    <div class="grid4" style="margin-top:20px">
+      <div class="mini rv"><span class="chip">ZATCA</span><h4><span data-l="ar">هيئة الزكاة والضريبة والجمارك</span><span data-l="en">Zakat, Tax &amp; Customs</span></h4><p><span data-l="ar">نظام امتثال وتقارير متكامل.</span><span data-l="en">Integrated compliance and reporting system.</span></p></div>
+      <div class="mini rv"><span class="chip">MISA</span><h4><span data-l="ar">وزارة الاستثمار</span><span data-l="en">Ministry of Investment</span></h4><p><span data-l="ar">خدمات رقمية لتسهيل الاستثمار من البداية للنهاية.</span><span data-l="en">End-to-end investment facilitation services.</span></p></div>
+      <div class="mini rv"><span class="chip">IMAM · PNU</span><h4><span data-l="ar">التعليم العالي</span><span data-l="en">Higher education</span></h4><p><span data-l="ar">منصة خدمات جامعية للطلاب والكادر والإدارة.</span><span data-l="en">University services platform for students, faculty and admin.</span></p></div>
+      <div class="mini rv"><span class="chip">TGA</span><h4><span data-l="ar">هيئة النقل</span><span data-l="en">Transport Authority</span></h4><p><span data-l="ar">منصة عمليات تنظيمية تضمن الامتثال التشريعي.</span><span data-l="en">Regulatory operations platform for legislative compliance.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEMS -->
+<section id="systems">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">الأنظمة والأتمتة</span><span data-l="en">Systems &amp; automation</span></div>
+      <h2><span data-l="ar">أنظمة بنيتُها لتعمل الإدارة بلا احتكاك</span><span data-l="en">Systems I built so management runs without friction</span></h2>
+    </div>
+    <div class="grid4">
+      <div class="mini rv"><span class="chip">Governance</span><h4><span data-l="ar">زمام</span><span data-l="en">Zimam</span></h4><p><span data-l="ar">لوحة حوكمة تنفيذية بمؤشرات أداء لحظية ومسارات تدقيق.</span><span data-l="en">Executive governance dashboard with real-time KPIs and audit trails.</span></p></div>
+      <div class="mini rv"><span class="chip">GCP</span><h4>HubEat</h4><p><span data-l="ar">منصة لتحسين الأساطيل واللوجستيات على Google Cloud.</span><span data-l="en">Fleet and logistics optimisation hub on Google Cloud.</span></p></div>
+      <div class="mini rv"><span class="chip">OWASP</span><h4>REMS</h4><p><span data-l="ar">محرك امتثال تنظيمي وأمني اجتاز تدقيق OWASP.</span><span data-l="en">Regulatory and security compliance engine, OWASP-audited.</span></p></div>
+      <div class="mini rv"><span class="chip">Jira · Outlook · AI</span><h4><span data-l="ar">مركز التقارير الآلي</span><span data-l="en">Automated reporting hub</span></h4><p><span data-l="ar">تقارير يومية تُولَّد آليًا من Jira وتُرسل عبر Outlook لمتابعة 55+ عقدًا.</span><span data-l="en">Daily reports auto-generated from Jira and sent via Outlook, tracking 55+ contracts.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">المنهجية</span><span data-l="en">Method</span></div>
+      <h2><span data-l="ar">كيف أحوّل الاحتياج إلى منتج قابل للقياس</span><span data-l="en">How I turn a need into a measurable product</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><h4><span data-l="ar">فهم المشكلة</span><span data-l="en">Frame the problem</span></h4><p><span data-l="ar">الفصل بين الطلب المباشر والاحتياج الفعلي.</span><span data-l="en">Separate the request from the real need.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">تحليل السوق</span><span data-l="en">Market analysis</span></h4><p><span data-l="ar">حجم الفرصة والسياق التنظيمي والقيود.</span><span data-l="en">Opportunity size, regulation and constraints.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">تحليل المنافسين</span><span data-l="en">Competitors</span></h4><p><span data-l="ar">قراءة تقنية وتشغيلية للفجوات وفرص التمايز.</span><span data-l="en">Technical and operational gaps and differentiation.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">فهم العميل</span><span data-l="en">Know the user</span></h4><p><span data-l="ar">صاحب القرار والمستخدم الميداني معًا.</span><span data-l="en">Both the decision-maker and the field user.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">المنتج والقياس</span><span data-l="en">Ship &amp; measure</span></h4><p><span data-l="ar">أولويات وخارطة طريق ومعايير نجاح تُتابَع بعد الإطلاق.</span><span data-l="en">Priorities, roadmap and success metrics tracked post-launch.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></div>
+      <h2><span data-l="ar">الكفاءات الكاملة</span><span data-l="en">Full competency stack</span></h2>
+    </div>
+    <div class="sk">
+      <div class="skb rv"><h4><span data-l="ar">إدارة المشاريع والحوكمة</span><span data-l="en">Project management &amp; governance</span></h4><div class="pills"><span>PMP® · PMBOK</span><span>PMO Governance</span><span>Risk Management</span><span>Portfolio Management</span><span>Agile / Scrum</span><span>OKRs</span><span>Budget Governance</span><span>Procurement &amp; Contracts</span><span>Crisis Management</span></div></div>
+      <div class="skb rv"><h4><span data-l="ar">إدارة المنتجات</span><span data-l="en">Product management</span></h4><div class="pills"><span>Product Discovery</span><span>Market Research</span><span>Competitive Analysis</span><span>Product Strategy</span><span>Roadmapping</span><span>Prioritization</span><span>Customer Journey</span><span>Go-to-Market</span><span>Product Analytics &amp; KPIs</span><span>Government Products</span></div></div>
+      <div class="skb rv"><h4><span data-l="ar">التقنية والقيادة</span><span data-l="en">Technology &amp; leadership</span></h4><div class="pills"><span>Google Cloud (GCP)</span><span>Jira · Automation</span><span>Odoo · Zoho CRM</span><span>AI Agents · Vibe Coding</span><span>OWASP Compliance</span><span>Design Thinking</span><span>Stakeholder Management (11+)</span><span>Team Leadership (45)</span><span>B2C · B2B · B2G</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sh rv" style="margin-inline:auto;text-align:center">
+      <div class="tag"><span data-l="ar">جهات عملت معها</span><span data-l="en">Organizations served</span></div>
+      <h2><span data-l="ar">ثقة الجهات الحكومية والشركات الكبرى</span><span data-l="en">Trusted by government and enterprise</span></h2>
+    </div>
+    <div class="marq rv"><div class="wall">
+      <span class="g"><span data-l="ar">الهيئة السعودية للمياه</span><span data-l="en">Saudi Water Authority</span></span>
+      <span class="g"><span data-l="ar">وزارة الطاقة</span><span data-l="en">Ministry of Energy</span></span>
+      <span class="g"><span data-l="ar">وزارة البيئة والمياه والزراعة</span><span data-l="en">MEWA</span></span>
+      <span class="g"><span data-l="ar">زاتكا</span><span data-l="en">ZATCA</span></span>
+      <span class="g"><span data-l="ar">وزارة الاستثمار</span><span data-l="en">Ministry of Investment</span></span>
+      <span class="g"><span data-l="ar">أمانة جدة</span><span data-l="en">Jeddah Municipality</span></span>
+      <span class="g"><span data-l="ar">هيئة النقل</span><span data-l="en">Transport Authority</span></span>
+      <span class="g"><span data-l="ar">جامعة الإمام · جامعة الأميرة نورة</span><span data-l="en">IMAM · PNU</span></span>
+      <span><span data-l="ar">أرامكو</span><span data-l="en">Aramco</span></span>
+      <span><span data-l="ar">بترومين</span><span data-l="en">Petromin</span></span>
+      <span><span data-l="ar">ساسكو</span><span data-l="en">SASCO</span></span>
+      <span><span data-l="ar">كاتريون</span><span data-l="en">Catrion</span></span>
+      <span><span data-l="ar">سوبر مايل</span><span data-l="en">Super Mile</span></span>
+      <span><span data-l="ar">تايتونكا</span><span data-l="en">Titonka</span></span>
+    <span class="dup" aria-hidden="true">
+      <span class="g"><span data-l="ar">الهيئة السعودية للمياه</span><span data-l="en">Saudi Water Authority</span></span>
+      <span class="g"><span data-l="ar">وزارة الطاقة</span><span data-l="en">Ministry of Energy</span></span>
+      <span class="g"><span data-l="ar">وزارة البيئة والمياه والزراعة</span><span data-l="en">MEWA</span></span>
+      <span class="g"><span data-l="ar">زاتكا</span><span data-l="en">ZATCA</span></span>
+      <span class="g"><span data-l="ar">وزارة الاستثمار</span><span data-l="en">Ministry of Investment</span></span>
+      <span class="g"><span data-l="ar">أمانة جدة</span><span data-l="en">Jeddah Municipality</span></span>
+      <span class="g"><span data-l="ar">هيئة النقل</span><span data-l="en">Transport Authority</span></span>
+      <span class="g"><span data-l="ar">جامعة الإمام · جامعة الأميرة نورة</span><span data-l="en">IMAM · PNU</span></span>
+      <span><span data-l="ar">أرامكو</span><span data-l="en">Aramco</span></span>
+      <span><span data-l="ar">بترومين</span><span data-l="en">Petromin</span></span>
+      <span><span data-l="ar">ساسكو</span><span data-l="en">SASCO</span></span>
+      <span><span data-l="ar">كاتريون</span><span data-l="en">Catrion</span></span>
+      <span><span data-l="ar">سوبر مايل</span><span data-l="en">Super Mile</span></span>
+      <span><span data-l="ar">تايتونكا</span><span data-l="en">Titonka</span></span>
+    </span></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="tag"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></div>
+      <h2><span data-l="ar">لنبنِ الأثر القادم معًا</span><span data-l="en">Let's build the next impact together</span></h2>
+      <p><span data-l="ar">منفتح على أدوار قيادة المشاريع والمنتجات في القطاع الحكومي وقطاع الطاقة والموارد الطبيعية والتقنية.</span><span data-l="en">Open to project and product leadership roles in government, energy &amp; natural resources, and technology.</span></p>
+      <div class="cl">
+        <a href="tel:+966593935677">📞 +966 59 393 5677</a>
+        <a href="mailto:A.alhumud0@gmail.com">✉️ A.alhumud0@gmail.com</a>
+        <a href="https://www.linkedin.com/in/aalhumud" target="_blank" rel="noopener">in linkedin.com/in/aalhumud</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><span class="num">© 2026</span> <span data-l="ar">عبدالرحمن الحمود · مدير مشاريع ومنتجات</span><span data-l="en">Abdulrahman Alhumud · Project &amp; Product Manager</span></footer>
+
+<script>
+(function(){
+  var h=document.documentElement, btn=document.getElementById('lang');
+  function setLang(l){
+    h.lang=l; h.dir=l==='ar'?'rtl':'ltr'; btn.textContent=l==='ar'?'EN':'عربي';
+    document.title=l==='ar'?'عبدالرحمن الحمود · مدير مشاريع ومنتجات':'Abdulrahman Alhumud · Project & Product Manager';
+    try{localStorage.setItem('aa-lang',l)}catch(e){}
+  }
+  var saved=null; try{saved=localStorage.getItem('aa-lang')}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang');
+  setLang(q==='en'||q==='ar'?q:(saved||'ar'));
+  btn.onclick=function(){setLang(h.lang==='ar'?'en':'ar')};
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('s',scrollY>20)},{passive:true});
+
+  var prog=document.getElementById('prog'),glow=document.getElementById('glow');
+  addEventListener('scroll',function(){var m=document.documentElement.scrollHeight-innerHeight;prog.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});
+  if(matchMedia('(pointer:fine)').matches){addEventListener('mousemove',function(e){glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true})}else{glow.style.display='none'}
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  document.querySelectorAll('.rot').forEach(function(el){
+    var w=el.getAttribute('data-w').split('|'),k=0; if(reduce)return;
+    setInterval(function(){el.className='rot out';setTimeout(function(){k=(k+1)%w.length;el.textContent=w[k];el.className='rot in'},350)},2600);
+  });
+  if(!reduce){var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
+    e.target.querySelectorAll('.stat b').forEach(function(b){var n=b.firstChild;if(!n||n.nodeType!==3)return;var t=parseInt(n.nodeValue,10);if(isNaN(t))return;var st=null;
+      function f(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);n.nodeValue=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})
+  })},{threshold:.4});document.querySelectorAll('.stats').forEach(function(el){cio.observe(el)})}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
