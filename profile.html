@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>عبدالرحمن الحمود · Abdulrahman Alhumud</title>
-<meta name="description" content="عبدالرحمن الحمود — مدير مشاريع أول ومدير منتجات (PMP®) في المنتجات الحكومية والتحول الرقمي.">
+<meta name="description" content="عبدالرحمن الحمود، مدير مشاريع أول ومدير منتجات (PMP®). أطلق «موجز» للمركز الأول في App Store، ونقل «راصد» إلى Google Cloud، واشتغل مع وزارات وهيئات حكومية.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Reem+Kufi:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -239,6 +239,12 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
 .lt figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
 @media(max-width:1000px){.logos{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:560px){.logos{grid-template-columns:repeat(2,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.gal figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);position:relative;background:var(--card)}
+.gal figure:nth-child(5n+1){grid-column:span 2;grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}}
 </style>
 </head>
 <body>
@@ -249,11 +255,11 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
     <a href="#top" class="brand"><b>AA</b><span data-l="ar">عبدالرحمن الحمود</span><span data-l="en">Abdulrahman Alhumud</span></a>
     <div class="links">
       <a href="#about"><span data-l="ar">نبذة</span><span data-l="en">About</span></a>
-      <a href="#experience"><span data-l="ar">الخبرات</span><span data-l="en">Experience</span></a>
-      <a href="#achievements"><span data-l="ar">الإنجازات</span><span data-l="en">Achievements</span></a>
-      <a href="#gov"><span data-l="ar">المشاريع الحكومية</span><span data-l="en">Government work</span></a>
-      <a href="#systems"><span data-l="ar">الأنظمة</span><span data-l="en">Systems</span></a>
-      <a href="#skills"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></a>
+      <a href="#experience"><span data-l="ar">المسيرة</span><span data-l="en">Career</span></a>
+      <a href="#achievements"><span data-l="ar">بالأرقام</span><span data-l="en">Numbers</span></a>
+      <a href="#gallery"><span data-l="ar">صور</span><span data-l="en">Photos</span></a>
+      <a href="#gov"><span data-l="ar">مشاريع حكومية</span><span data-l="en">Government</span></a>
+      <a href="#systems"><span data-l="ar">أدوات بنيتها</span><span data-l="en">Tools I built</span></a>
       <a href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a>
     </div>
     <button class="lang" id="lang" aria-label="Switch language">EN</button>
@@ -265,15 +271,14 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="eyebrow"><i></i><span data-l="ar">متاح لأدوار قيادة المشاريع والمنتجات</span><span data-l="en">Open to project &amp; product leadership roles</span></span>
+        <span class="eyebrow"><i></i><span data-l="ar">أبحث عن دوري الجاي في إدارة المشاريع أو المنتجات</span><span data-l="en">Looking for my next project or product role</span></span>
         <h1><span data-l="ar">عبدالرحمن <span>الحمود</span></span><span data-l="en">Abdulrahman <span>Alhumud</span></span></h1>
-        <div class="role"><span data-l="ar">أصنع الأثر في <span class="rot" data-w="المنتجات الحكومية|التحول الرقمي|قطاع الطاقة والمياه|الحوكمة وإدارة المحافظ">المنتجات الحكومية</span></span><span data-l="en">Building impact in <span class="rot" data-w="government products|digital transformation|energy &amp; water|portfolio governance">government products</span></span><br><span style="font-size:.85em;color:var(--dim)"><span data-l="ar">مدير مشاريع أول · مدير منتجات · PMP®</span><span data-l="en">Senior Project Manager · Product Manager · PMP®</span></span></div>
+        <div class="role"><span data-l="ar">أشتغل على <span class="rot" data-w="منتجات حكومية|مشاريع الطاقة والمياه|إطلاق التطبيقات|حوكمة المشاريع">منتجات حكومية</span></span><span data-l="en">I work on <span class="rot" data-w="government products|energy &amp; water projects|app launches|project governance">government products</span></span><br><span style="font-size:.85em;color:var(--dim)"><span data-l="ar">مدير مشاريع أول ومدير منتجات · PMP®</span><span data-l="en">Senior Project Manager &amp; Product Manager · PMP®</span></span></div>
         <p class="lead">
-          <span data-l="ar">أقود التحول الرقمي في القطاعات الاستهلاكية والمؤسسية والحكومية (B2C · B2B · B2G) — من إطلاق منتج تصدّر متجر التطبيقات، إلى إنقاذ منصة متعثرة وترحيلها إلى Google Cloud، وصولًا إلى بناء حلول تشغيلية لأهم الجهات الحكومية في المملكة.</span>
-          <span data-l="en">I lead digital transformation across B2C, B2B and B2G — from launching a product that hit #1 on the App Store, to turning around a struggling platform and migrating it to Google Cloud, to building operational solutions for the Kingdom's most critical government entities.</span>
+          <span data-l="ar">استلمت منصة «راصد» وهي تعاني تقنيًا وفريقها مشتت. خلال سنتين رتّبنا البيت من الداخل، ونقلناها إلى Google Cloud بدون ما تتوقف دقيقة، وصارت الإيرادات أربعة أضعاف. وقبلها أطلقت تطبيق «موجز» ووصل للمركز الأول في App Store خلال أربعة شهور.</span><span data-l="en">I took over Rased when the platform was unstable and the team was pulling in different directions. Two years later it runs on Google Cloud, it never went down during the move, and revenue is four times what it was. Before that I launched Mojaz, which hit #1 on the Saudi App Store in four months.</span>
         </p>
         <div class="cta">
-          <a class="btn p" href="#experience"><span data-l="ar">استعرض الخبرات ←</span><span data-l="en">View experience →</span></a>
+          <a class="btn p" href="#experience"><span data-l="ar">شوف المسيرة ←</span><span data-l="en">See my career →</span></a>
           <a class="btn g" href="#contact"><span data-l="ar">تواصل معي</span><span data-l="en">Get in touch</span></a>
         </div>
       </div>
@@ -282,7 +287,7 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
           <img src="abdulrahman.png" alt="Abdulrahman Alhumud" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
           <span class="ph">AA</span>
         </div></div>
-        <div class="badge a"><strong>4×</strong><span data-l="ar">نمو الإيرادات</span><span data-l="en">Revenue growth</span></div>
+        <div class="badge a"><strong>4×</strong><span data-l="ar">الإيرادات</span><span data-l="en">Revenue</span></div>
         <div class="badge b"><strong>#1</strong><span data-l="ar">App Store · موجز</span><span data-l="en">App Store · Mojaz</span></div>
       </div>
     </div>
@@ -291,12 +296,12 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
 
 <div class="wrap">
   <div class="stats rv">
-    <div class="stat"><b class="num" data-c="4">4<em>×</em></b><span data-l="ar">نمو الإيرادات</span><span data-l="en">Revenue growth</span></div>
-    <div class="stat"><b class="num">380<em>+</em></b><span data-l="ar">عميل مؤسسي</span><span data-l="en">Enterprise clients</span></div>
-    <div class="stat"><b class="num">45</b><span data-l="ar">عضو فريق</span><span data-l="en">Team members</span></div>
+    <div class="stat"><b class="num">4<em>×</em></b><span data-l="ar">نمو الإيرادات</span><span data-l="en">Revenue growth</span></div>
+    <div class="stat"><b class="num">380<em>+</em></b><span data-l="ar">عميل</span><span data-l="en">Clients</span></div>
+    <div class="stat"><b class="num">45</b><span data-l="ar">شخص في الفريق</span><span data-l="en">People on the team</span></div>
     <div class="stat"><b class="num">5<em>/</em>12</b><span data-l="ar">منتجات / خدمات</span><span data-l="en">Products / services</span></div>
-    <div class="stat"><b class="num">90<em>%</em></b><span data-l="ar">تسليم في الوقت</span><span data-l="en">On-time delivery</span></div>
-    <div class="stat"><b class="num">55<em>+</em></b><span data-l="ar">عقد مُنفّذ</span><span data-l="en">Contracts delivered</span></div>
+    <div class="stat"><b class="num">90<em>%</em></b><span data-l="ar">تسليم في الموعد</span><span data-l="en">Delivered on time</span></div>
+    <div class="stat"><b class="num">55<em>+</em></b><span data-l="ar">عقد</span><span data-l="en">Contracts</span></div>
   </div>
 </div>
 
@@ -305,17 +310,17 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
   <div class="wrap about">
     <div class="rv">
       <div class="tag"><span data-l="ar">نبذة</span><span data-l="en">About</span></div>
-      <h2><span data-l="ar">بين الهندسة والسوق.. أضمن أن يحصل كلاهما على ما يحتاجه</span><span data-l="en">Between engineering and the market — making sure both get what they need</span></h2>
-      <p><span data-l="ar">مدير مشاريع ومنتجات حاصل على شهادة PMP®، أجمع بين ثلاثة تخصصات نادرًا ما تجتمع: انضباط إدارة المشاريع والحوكمة، وحِرفة إدارة المنتج، وعقلية تطوير الأعمال والنمو.</span><span data-l="en">A PMP®-certified project and product manager combining three disciplines that rarely meet: PMO rigor and governance, product craft, and a business-development growth mindset.</span></p>
-      <p><span data-l="ar">خلال الفترة 2022–2025 أطلقت 5 منتجات و12 خدمة، وقدت فريقًا متعدد التخصصات من 45 عضوًا، وأدرت أكثر من 11 مجموعة من أصحاب المصلحة — من فرق البنية التحتية والأمن السيبراني إلى Google والجهات الحكومية — وحققت نموًا في الإيرادات بأربعة أضعاف.</span><span data-l="en">Between 2022 and 2025 I launched 5 products and 12 services, led a 45-member cross-functional team, managed 11+ stakeholder groups — from infrastructure and cybersecurity to Google and government entities — and delivered 4× revenue growth.</span></p>
-      <p><span data-l="ar">أبدأ دائمًا من فهم المشكلة قبل الحل، وأبني القرار على البيانات، وأتحقق بإثبات مفهوم قبل التوسع.</span><span data-l="en">I always start from the problem before the solution, base decisions on data, and validate with a proof of concept before scaling.</span></p>
+      <h2><span data-l="ar">أقف بين فريق التقنية والعميل</span><span data-l="en">I sit between the engineers and the client</span></h2>
+      <p><span data-l="ar">أنا عبدالرحمن، مدير مشاريع ومنتجات وعندي شهادة PMP. أغلب يومي أقضيه في إني أخلي فريق التقنية والجهة اللي نخدمها يفهمون بعض، ويمشون على نفس الخطة.</span><span data-l="en">I'm Abdulrahman, a PMP-certified project and product manager. Most of my day goes into making sure the tech team and the client understand each other and stick to the same plan.</span></p>
+      <p><span data-l="ar">من 2022 إلى 2025 اشتغلت على منتجات للأفراد والشركات والجهات الحكومية. قدت فريق فيه 45 شخص من تخصصات مختلفة، وتعاملت مع أكثر من 11 جهة داخل الشركة وخارجها، من فريق الأمن السيبراني عندنا إلى Google إلى الوزارات.</span><span data-l="en">From 2022 to 2025 I worked on products for consumers, companies and government. I led a 45-person team from different disciplines and worked with more than 11 groups inside and outside the company, from our own cybersecurity team to Google to government ministries.</span></p>
+      <p><span data-l="ar">قاعدتي بسيطة: أفهم المشكلة قبل ما أفكر في الحل، وأجرّب على نطاق صغير قبل ما نصرف على الكبير.</span><span data-l="en">My rule is simple: understand the problem before thinking about solutions, and test small before spending big.</span></p>
     </div>
     <div class="facts rv">
-      <div class="fact"><span class="ic">🎓</span><div><small><span data-l="ar">الشهادة المهنية</span><span data-l="en">Certification</span></small><b>PMP® — Project Management Professional (PMI)</b></div></div>
-      <div class="fact"><span class="ic">☁️</span><div><small><span data-l="ar">السحابة</span><span data-l="en">Cloud</span></small><b><span data-l="ar">قيادة ترحيل كامل إلى Google Cloud (GCP)</span><span data-l="en">Led a full migration to Google Cloud (GCP)</span></b></div></div>
-      <div class="fact"><span class="ic">🏛️</span><div><small><span data-l="ar">القطاعات</span><span data-l="en">Sectors</span></small><b><span data-l="ar">حكومي · طاقة ومياه · نقل · مركبات</span><span data-l="en">Government · Energy &amp; Water · Transport · Automotive</span></b></div></div>
-      <div class="fact"><span class="ic">📍</span><div><small><span data-l="ar">الموقع</span><span data-l="en">Location</span></small><b><span data-l="ar">المملكة العربية السعودية</span><span data-l="en">Saudi Arabia</span></b></div></div>
-      <div class="fact"><span class="ic">🗣️</span><div><small><span data-l="ar">اللغات</span><span data-l="en">Languages</span></small><b><span data-l="ar">العربية · الإنجليزية</span><span data-l="en">Arabic · English</span></b></div></div>
+      <div class="fact"><span class="ic">🎓</span><div><small><span data-l="ar">الشهادة</span><span data-l="en">Certification</span></small><b>PMP® (PMI)</b></div></div>
+      <div class="fact"><span class="ic">☁️</span><div><small><span data-l="ar">السحابة</span><span data-l="en">Cloud</span></small><b><span data-l="ar">نقلت منصة كاملة إلى Google Cloud</span><span data-l="en">Moved a full platform to Google Cloud</span></b></div></div>
+      <div class="fact"><span class="ic">🏛️</span><div><small><span data-l="ar">القطاعات</span><span data-l="en">Sectors</span></small><b><span data-l="ar">حكومي · طاقة ومياه · نقل · سيارات</span><span data-l="en">Government · Energy &amp; water · Transport · Automotive</span></b></div></div>
+      <div class="fact"><span class="ic">📍</span><div><small><span data-l="ar">المكان</span><span data-l="en">Based in</span></small><b><span data-l="ar">السعودية</span><span data-l="en">Saudi Arabia</span></b></div></div>
+      <div class="fact"><span class="ic">🗣️</span><div><small><span data-l="ar">اللغات</span><span data-l="en">Languages</span></small><b><span data-l="ar">العربية والإنجليزية</span><span data-l="en">Arabic and English</span></b></div></div>
     </div>
   </div>
 </section>
@@ -324,26 +329,26 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
 <section class="alt">
   <div class="wrap">
     <div class="sh rv">
-      <div class="tag"><span data-l="ar">ثلاثة تخصصات</span><span data-l="en">Three disciplines</span></div>
-      <h2><span data-l="ar">إدارة مشاريع · إدارة منتجات · تطوير أعمال</span><span data-l="en">Project · Product · Business Development</span></h2>
+      <div class="tag"><span data-l="ar">ثلاث قبعات</span><span data-l="en">Three hats</span></div>
+      <h2><span data-l="ar">مشاريع، ومنتجات، وتطوير أعمال</span><span data-l="en">Projects, products and business development</span></h2>
     </div>
     <div class="cards3">
       <div class="dc rv" style="--c:var(--gold)">
         <div class="ab">PM</div>
-        <h3><span data-l="ar">إدارة المشاريع</span><span data-l="en">Project Management</span></h3>
-        <p><span data-l="ar">تنفيذ قائم على الحوكمة وإطار PMBOK في كل مشروع، مع إدارة المخاطر وخرائط الاعتماديات وسجلات القرار.</span><span data-l="en">Governance-first delivery on a PMBOK framework, with risk management, dependency mapping and decision logs.</span></p>
-        <div class="row"><div><b class="num">90%</b><span data-l="ar">في الوقت</span><span data-l="en">On time</span></div><div><b class="num">40+</b><span data-l="ar">أمر شراء</span><span data-l="en">POs</span></div><div><b class="num">55+</b><span data-l="ar">عقد</span><span data-l="en">Contracts</span></div></div>
+        <h3><span data-l="ar">إدارة المشاريع</span><span data-l="en">Project management</span></h3>
+        <p><span data-l="ar">كل مشروع يبدأ عندي بخطة واضحة: مين مسؤول عن إيش، ومتى نصعّد المشكلة، ووين نكتب القرارات.</span><span data-l="en">Every project starts with a clear plan: who owns what, when a problem gets escalated, and where decisions are written down.</span></p>
+        <div class="row"><div><b class="num">90%</b><span data-l="ar">في الموعد</span><span data-l="en">On time</span></div><div><b class="num">40+</b><span data-l="ar">أمر شراء</span><span data-l="en">POs</span></div><div><b class="num">55+</b><span data-l="ar">عقد</span><span data-l="en">Contracts</span></div></div>
       </div>
       <div class="dc rv" style="--c:var(--teal)">
         <div class="ab">PdM</div>
-        <h3><span data-l="ar">إدارة المنتجات</span><span data-l="en">Product Management</span></h3>
-        <p><span data-l="ar">ملكية كاملة لدورة حياة المنتج من الاكتشاف وتحليل السوق والمنافسين حتى الإطلاق وقياس الأثر.</span><span data-l="en">Full product-lifecycle ownership: discovery, market and competitor analysis, launch and impact measurement.</span></p>
+        <h3><span data-l="ar">إدارة المنتجات</span><span data-l="en">Product management</span></h3>
+        <p><span data-l="ar">أنزل للمستخدم بنفسي. قبل ما نطلق «موجز» درسنا سلوك أكثر من 800 عميل، وأقرأ المنافسين تقنيًا وتشغيليًا قبل ما أكتب أي متطلب.</span><span data-l="en">I go to the users myself. Before Mojaz launched we studied 800+ customers, and I look at competitors' tech and operations before writing a single requirement.</span></p>
         <div class="row"><div><b class="num">#1</b><span>App Store</span></div><div><b class="num">5</b><span data-l="ar">منتجات</span><span data-l="en">Products</span></div><div><b class="num">25M+</b><span data-l="ar">ظهور</span><span data-l="en">Impressions</span></div></div>
       </div>
       <div class="dc rv" style="--c:var(--blue)">
         <div class="ab">BD</div>
-        <h3><span data-l="ar">تطوير الأعمال</span><span data-l="en">Business Development</span></h3>
-        <p><span data-l="ar">بناء شراكات استراتيجية مع جهات حكومية وشركات طاقة كبرى، تُترجم إلى عقود وإيرادات فعلية.</span><span data-l="en">Strategic partnerships with government entities and major energy players that translate into contracts and revenue.</span></p>
+        <h3><span data-l="ar">تطوير الأعمال</span><span data-l="en">Business development</span></h3>
+        <p><span data-l="ar">أغلب عملائي جهات حكومية وشركات طاقة. وقّعنا أكثر من 55 عقد، وأول شراكة كبيرة كانت مع بترومين.</span><span data-l="en">Most of my clients are government entities and energy companies. We signed 55+ contracts, and the first big one was with Petromin.</span></p>
         <div class="row"><div><b class="num">4×</b><span data-l="ar">إيرادات</span><span data-l="en">Revenue</span></div><div><b class="num">380+</b><span data-l="ar">عميل</span><span data-l="en">Clients</span></div><div><b class="num">500%</b><span data-l="ar">نمو الأسطول</span><span data-l="en">Fleet growth</span></div></div>
       </div>
     </div>
@@ -354,62 +359,63 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
 <section id="experience">
   <div class="wrap">
     <div class="sh rv">
-      <div class="tag"><span data-l="ar">المسيرة المهنية</span><span data-l="en">Career journey</span></div>
-      <h2><span data-l="ar">رحلة الأثر 2022 – 2025</span><span data-l="en">The evolution of impact, 2022 – 2025</span></h2>
-      <p><span data-l="ar">أربع مراحل، من سرعة الإطلاق إلى قيادة محفظة كاملة على مستوى المؤسسة.</span><span data-l="en">Four phases — from launch velocity to leading a full enterprise portfolio.</span></p>
+      <div class="tag"><span data-l="ar">المسيرة</span><span data-l="en">Career</span></div>
+      <h2><span data-l="ar">أربع سنوات، أربع مراحل</span><span data-l="en">Four years, four chapters</span></h2>
+      <p><span data-l="ar">من الأحدث للأقدم.</span><span data-l="en">Newest first.</span></p>
     </div>
     <div class="tl">
-      <div class="ti rv"><div class="tc"><span class="big">2025</span><div class="ch"><span data-l="ar">الفصل الرابع</span><span data-l="en">Chapter IV</span></div>
-        <div class="th"><h3><span data-l="ar">قيادة المحفظة والتوسع الاستراتيجي</span><span data-l="en">Strategic portfolio scaling</span></h3><span class="yr num">2025</span></div>
-        <div class="co"><span data-l="ar">راصد · مدير مشاريع أول / مدير منتجات</span><span data-l="en">Rased · Senior Project Manager / Product Manager</span></div>
-        <p><span data-l="ar">الانتقال من التعافي إلى التحول: قيادة محفظة كاملة تخدم القطاعات الثلاثة B2C و B2B و B2G بالتوازي مع توسيع المنتجات والخدمات والفريق.</span><span data-l="en">From turnaround to transformation: leading a full portfolio across B2C, B2B and B2G while scaling products, services and the team in parallel.</span></p>
+      <div class="ti rv"><div class="tc"><span class="big">2025</span><div class="ch"><span data-l="ar">المرحلة الرابعة</span><span data-l="en">Chapter IV</span></div>
+        <div class="th"><h3><span data-l="ar">توسيع المحفظة</span><span data-l="en">Growing the portfolio</span></h3><span class="yr num">2025</span></div>
+        <div class="co"><span data-l="ar">راصد · مدير مشاريع أول ومدير منتجات</span><span data-l="en">Rased · Senior Project Manager &amp; Product Manager</span></div>
+        <p><span data-l="ar">بعد ما استقر كل شي، صار التركيز على النمو. كنا نخدم أفراد وشركات وجهات حكومية في نفس الوقت، ونطلق منتجات جديدة والفريق يكبر.</span><span data-l="en">Once things were stable, the focus moved to growth. We were serving consumers, companies and government at the same time, shipping new products while the team grew.</span></p>
         <ul>
-          <li><span data-l="ar">تحقيق نمو في الإيرادات بأربعة أضعاف وتوسيع قاعدة العملاء إلى أكثر من 380 عميلًا مؤسسيًا وحكوميًا.</span><span data-l="en">Delivered 4× revenue growth and grew the base to 380+ enterprise and government clients.</span></li>
-          <li><span data-l="ar">إطلاق 4 منتجات و8 خدمات مبنية على تحليل سلوك أكثر من 1,000 عميل، بفريق متعدد التخصصات من 45 عضوًا.</span><span data-l="en">Launched 4 products and 8 services built on the behaviour of 1,000+ customers, with a 45-member cross-functional team.</span></li>
-          <li><span data-l="ar">إطلاق لوحة الحوكمة التنفيذية «زمام» وإتمام تدقيق الأمان لنظام REMS وفق معايير OWASP.</span><span data-l="en">Launched the Zimam executive governance dashboard and completed the OWASP security audit of REMS.</span></li>
-          <li><span data-l="ar">أتمتة لوحات المتابعة وتقارير Jira باستخدام Vibe Coding ووكلاء ذكاء اصطناعي، مما خفّض تكاليف الإنتاج.</span><span data-l="en">Automated dashboards and Jira reporting with Vibe Coding and autonomous AI agents, cutting production costs.</span></li>
+          <li><span data-l="ar">الإيرادات صارت أربعة أضعاف، والعملاء تجاوزوا 380 بين شركات وجهات حكومية.</span><span data-l="en">Revenue grew 4×, and we passed 380 clients across companies and government.</span></li>
+          <li><span data-l="ar">أطلقنا 4 منتجات و8 خدمات، وبنيناها على بيانات استخدام أكثر من 1,000 عميل.</span><span data-l="en">We launched 4 products and 8 services, built on usage data from 1,000+ customers.</span></li>
+          <li><span data-l="ar">بنيت «زمام»، لوحة متابعة للإدارة العليا، واجتاز نظام REMS تدقيق OWASP الأمني.</span><span data-l="en">I built Zimam, a dashboard for senior management, and REMS passed its OWASP security audit.</span></li>
+          <li><span data-l="ar">صارت تقارير Jira واللوحات تطلع تلقائيًا بوكلاء ذكاء اصطناعي، فوفّرنا ساعات كانت تروح في الشغل اليدوي وخفّضنا تكاليف الإنتاج.</span><span data-l="en">I automated our Jira reports and dashboards with AI agents, which saved hours of manual work and cut production costs.</span></li>
         </ul>
-        <div class="kpis"><span class="kpi"><b class="num">4×</b><span data-l="ar">إيرادات</span><span data-l="en">revenue</span></span><span class="kpi"><b class="num">380+</b><span data-l="ar">عميل</span><span data-l="en">clients</span></span><span class="kpi"><b class="num">90%</b><span data-l="ar">تسليم في الوقت</span><span data-l="en">on-time</span></span><span class="kpi"><b class="num">45</b><span data-l="ar">عضو</span><span data-l="en">team</span></span></div>
+        <div class="kpis"><span class="kpi"><b class="num">4×</b><span data-l="ar">إيرادات</span><span data-l="en">revenue</span></span><span class="kpi"><b class="num">380+</b><span data-l="ar">عميل</span><span data-l="en">clients</span></span><span class="kpi"><b class="num">90%</b><span data-l="ar">في الموعد</span><span data-l="en">on time</span></span><span class="kpi"><b class="num">45</b><span data-l="ar">شخص</span><span data-l="en">people</span></span></div>
       </div></div>
 
-      <div class="ti rv"><div class="tc"><span class="big">2024</span><div class="ch"><span data-l="ar">الفصل الثالث</span><span data-l="en">Chapter III</span></div>
-        <div class="th"><h3><span data-l="ar">القفزة: الترحيل السحابي والابتكار</span><span data-l="en">The leap: cloud migration &amp; innovation</span></h3><span class="yr num">2024</span></div>
+      <div class="ti rv"><div class="tc"><span class="big">2024</span><div class="ch"><span data-l="ar">المرحلة الثالثة</span><span data-l="en">Chapter III</span></div>
+        <div class="th"><h3><span data-l="ar">النقل إلى Google Cloud</span><span data-l="en">Moving to Google Cloud</span></h3><span class="yr num">2024</span></div>
         <div class="co"><span data-l="ar">راصد · مدير مشاريع</span><span data-l="en">Rased · Project Manager</span></div>
-        <p><span data-l="ar">بعد استعادة الاستقرار، الانتقال إلى الهجوم: قيادة ترحيل كامل إلى Google Cloud وإطلاق منظومة منتجات رقمية جديدة.</span><span data-l="en">With stability restored, going on offense: leading a full migration to Google Cloud and launching a new suite of digital products.</span></p>
+        <p><span data-l="ar">أول ما هدأت الأمور، قررنا ننقل المنصة كاملة إلى Google Cloud ونطلق منتج جديد.</span><span data-l="en">As soon as things calmed down, we decided to move the whole platform to Google Cloud and launch a new product.</span></p>
         <ul>
-          <li><span data-l="ar">قيادة ترحيل شامل إلى GCP دون توقف للخدمة وباستمرارية كاملة، بالتنسيق مع فريق Google والاستضافة الخارجية.</span><span data-l="en">Led an end-to-end GCP migration with zero downtime, coordinating with Google and external hosting teams.</span></li>
-          <li><span data-l="ar">إطلاق المنتج الرئيسي في موعده وضمن الميزانية، مع 4 خدمات داعمة.</span><span data-l="en">Shipped the flagship product on schedule and within budget, plus 4 supporting services.</span></li>
-          <li><span data-l="ar">توسيع دائرة أصحاب المصلحة لتشمل الشؤون القانونية والمشتريات والمالية والتسويق.</span><span data-l="en">Expanded the stakeholder circle to Legal, Procurement, Finance and Marketing.</span></li>
-          <li><span data-l="ar">تحليل تنافسي موسّع (تقني وتشغيلي) لمنافسين محليين وعالميين، أسهم في ست قرارات استراتيجية وجّهت مسار المنتج.</span><span data-l="en">Ran a deep technical and operational competitor analysis (local and global) that shaped six strategic product decisions.</span></li>
+          <li><span data-l="ar">نقلنا المنصة بدون أي توقف للخدمة، بالتنسيق مع فريق Google ومزوّد الاستضافة.</span><span data-l="en">We migrated the platform with zero downtime, working with Google's team and our hosting provider.</span></li>
+          <li><span data-l="ar">أطلقنا المنتج الرئيسي في وقته وبميزانيته، ومعه 4 خدمات.</span><span data-l="en">We shipped the main product on time and on budget, with 4 services around it.</span></li>
+          <li><span data-l="ar">دخلت معنا فرق جديدة: القانونية والمشتريات والمالية والتسويق.</span><span data-l="en">New teams joined the work: legal, procurement, finance and marketing.</span></li>
+          <li><span data-l="ar">درست المنافسين المحليين والعالميين بالتفصيل، وطلعنا منها بست قرارات غيّرت اتجاه المنتج.</span><span data-l="en">I studied local and global competitors in depth, and that led to six decisions that changed the product's direction.</span></li>
         </ul>
         <div class="kpis"><span class="kpi"><b class="num">100%</b><span data-l="ar">جاهزية سحابية</span><span data-l="en">cloud readiness</span></span><span class="kpi"><b class="num">95%</b><span data-l="ar">تسليم المنتج</span><span data-l="en">product delivery</span></span><span class="kpi"><b class="num">88%</b><span data-l="ar">تبنّي الخدمات</span><span data-l="en">service adoption</span></span></div>
       </div></div>
 
-      <div class="ti rv"><div class="tc"><span class="big">2023</span><div class="ch"><span data-l="ar">الفصل الثاني</span><span data-l="en">Chapter II</span></div>
-        <div class="th"><h3><span data-l="ar">التحوّل: إدارة أزمة وحوكمة</span><span data-l="en">The turnaround: crisis &amp; governance</span></h3><span class="yr num">2023</span></div>
+      <div class="ti rv"><div class="tc"><span class="big">2023</span><div class="ch"><span data-l="ar">المرحلة الثانية</span><span data-l="en">Chapter II</span></div>
+        <div class="th"><h3><span data-l="ar">سنة الإنقاذ</span><span data-l="en">The rescue year</span></h3><span class="yr num">2023</span></div>
         <div class="co"><span data-l="ar">راصد · مدير مشاريع</span><span data-l="en">Rased · Project Manager</span></div>
-        <p><span data-l="ar">استلام وضع حرج: ديون تقنية متراكمة، وفريق غير متوائم، وثقة متراجعة من أصحاب المصلحة — وتطبيق أطر حوكمة PMO لاستعادة التعافي الكامل.</span><span data-l="en">Inherited a critical situation — legacy technical debt, team misalignment and eroding stakeholder trust — and applied PMO governance to drive a full recovery.</span></p>
+        <p><span data-l="ar">استلمت المنصة وفيها مشاكل تقنية متراكمة، والفريق ما كان ماشي باتجاه واحد، وأصحاب المصلحة بدأوا يفقدون الثقة.</span><span data-l="en">When I took over, the platform had piled-up technical problems, the team wasn't aligned, and stakeholders were losing confidence.</span></p>
         <ul>
-          <li><span data-l="ar">تأسيس حوكمة PMO: ملكية واضحة، ومسارات تصعيد، وسجلات قرار.</span><span data-l="en">Instituted PMO governance: clear ownership, escalation paths and decision logs.</span></li>
-          <li><span data-l="ar">إعادة بناء إيقاع السبرنت والمراجعات وخرائط الاعتماديات، واستعادة الموثوقية التقنية عبر تحليل الأسباب الجذرية.</span><span data-l="en">Rebuilt sprint cadence, retrospectives and dependency maps; restored reliability through root-cause analysis.</span></li>
-          <li><span data-l="ar">إعادة مواءمة فريق من 20 عضوًا حول OKRs ومعالم تسليم مشتركة، والتنسيق بين 7 فرق: البنية التحتية، الأمن السيبراني، التطبيقات، قواعد البيانات، التقنية، المبيعات، وخدمة العملاء.</span><span data-l="en">Re-aligned a 20-member team around shared OKRs and milestones, coordinating 7 teams: infrastructure, cybersecurity, application, database, technical, sales and customer service.</span></li>
-          <li><span data-l="ar">قيادة توسع تشغيلي بنمو 500% في أسطول المركبات، وإطلاق منصة HubEat للوجستيات على GCP.</span><span data-l="en">Drove a 500% vehicle-fleet expansion and shipped the HubEat logistics platform on GCP.</span></li>
+          <li><span data-l="ar">حطيت قواعد واضحة: كل مهمة لها مالك، وكل مشكلة لها طريق تصعيد، وكل قرار مكتوب.</span><span data-l="en">I set clear rules: every task has an owner, every problem has an escalation path, every decision is written down.</span></li>
+          <li><span data-l="ar">رجعنا للسبرنتات والمراجعات الدورية، وصرنا نحل الأعطال من جذورها.</span><span data-l="en">We went back to regular sprints and retros, and started fixing failures at the root.</span></li>
+          <li><span data-l="ar">جمعت فريق من 20 شخص حول أهداف مشتركة، ونسّقت بين 7 فرق من البنية التحتية إلى خدمة العملاء.</span><span data-l="en">I brought a 20-person team together around shared goals and coordinated 7 teams, from infrastructure to customer service.</span></li>
+          <li><span data-l="ar">كبر أسطول المركبات 500%، وأطلقنا منصة HubEat للوجستيات على GCP.</span><span data-l="en">The vehicle fleet grew 500%, and we launched the HubEat logistics platform on GCP.</span></li>
         </ul>
-        <div class="kpis"><span class="kpi"><b class="num">20</b><span data-l="ar">عضو</span><span data-l="en">members</span></span><span class="kpi"><b class="num">7</b><span data-l="ar">فرق</span><span data-l="en">teams</span></span><span class="kpi"><b class="num">500%</b><span data-l="ar">نمو الأسطول</span><span data-l="en">fleet growth</span></span></div>
+        <div class="kpis"><span class="kpi"><b class="num">20</b><span data-l="ar">شخص</span><span data-l="en">people</span></span><span class="kpi"><b class="num">7</b><span data-l="ar">فرق</span><span data-l="en">teams</span></span><span class="kpi"><b class="num">500%</b><span data-l="ar">نمو الأسطول</span><span data-l="en">fleet growth</span></span></div>
       </div></div>
 
-      <div class="ti rv"><div class="tc"><span class="big">2022</span><div class="ch"><span data-l="ar">الفصل الأول</span><span data-l="en">Chapter I</span></div>
-        <div class="th"><h3><span data-l="ar">السبرنت: إطلاق «موجز» ودخول سوق السيارات</span><span data-l="en">The sprint: launching Mojaz in the automotive market</span></h3><span class="yr num">2022</span></div>
-        <div class="co"><span data-l="ar">موجز · منتج استهلاكي (B2C)</span><span data-l="en">Mojaz · Consumer product (B2C)</span></div>
-        <p><span data-l="ar">قيادة إطلاق سريع لمنتج استهلاكي في سوق فحص المركبات السعودي، تصدّر متجر التطبيقات خلال أربعة أشهر.</span><span data-l="en">Led a high-velocity consumer launch in the Saudi vehicle-inspection market, reaching #1 on the App Store within four months.</span></p>
+      <div class="ti rv"><div class="tc"><span class="big">2022</span><div class="ch"><span data-l="ar">المرحلة الأولى</span><span data-l="en">Chapter I</span></div>
+        <div class="th"><h3><span data-l="ar">إطلاق «موجز»</span><span data-l="en">Launching Mojaz</span></h3><span class="yr num">2022</span></div>
+        <div class="co"><span data-l="ar">موجز · تطبيق للأفراد</span><span data-l="en">Mojaz · consumer app</span></div>
+        <p><span data-l="ar">دخلنا سوق فحص السيارات بتطبيق جديد، والسوق فيه منافسين قبلنا. بعد أربعة شهور كان التطبيق الأول في App Store السعودي.</span><span data-l="en">We entered the vehicle-inspection market with a new app, in a market that already had players. Four months later it was #1 on the Saudi App Store.</span></p>
         <ul>
-          <li><span data-l="ar">تحليل سلوكي لأكثر من 800 عميل لفهم دوافع الاستخدام ونقاط الاحتكاك في رحلة الإعداد.</span><span data-l="en">Behavioural analysis of 800+ customers to understand motivations and onboarding friction.</span></li>
-          <li><span data-l="ar">حملات تسويقية وتطوير أعمال بالتكامل مع مؤثرين ومعارض سيارات حققت أكثر من 25 مليون ظهور.</span><span data-l="en">Marketing and BD campaigns with influencers and car dealerships generating 25M+ impressions.</span></li>
-          <li><span data-l="ar">نمو التنزيلات بأكثر من 250% والوصول للمركز الأول في App Store بالسعودية.</span><span data-l="en">Grew downloads by 250%+ and reached #1 on the Saudi App Store.</span></li>
-          <li><span data-l="ar">بناء منظومة CRM موحّدة (Odoo و Zoho عبر OAuth 2.0 على Vercel) وتوقيع أول شراكة كبرى مع بترومين.</span><span data-l="en">Built a unified CRM stack (Odoo &amp; Zoho via OAuth 2.0 on Vercel) and closed the first major partnership with Petromin.</span></li>
+          <li><span data-l="ar">قبل الإطلاق درسنا سلوك أكثر من 800 عميل عشان نعرف وين يتعثرون في التسجيل.</span><span data-l="en">Before launch we studied 800+ customers to see where they got stuck during sign-up.</span></li>
+          <li><span data-l="ar">اشتغلنا مع مؤثرين ومعارض سيارات، ووصلت الحملات لأكثر من 25 مليون ظهور.</span><span data-l="en">We worked with influencers and car dealerships, and the campaigns reached 25M+ impressions.</span></li>
+          <li><span data-l="ar">التحميلات زادت أكثر من 250%.</span><span data-l="en">Downloads grew more than 250%.</span></li>
+          <li><span data-l="ar">ربطت Odoo وZoho في نظام CRM واحد، ووقّعنا أول شراكة كبيرة مع بترومين.</span><span data-l="en">I connected Odoo and Zoho into one CRM, and we signed our first big partnership with Petromin.</span></li>
         </ul>
-        <div class="kpis"><span class="kpi"><b class="num">#1</b>App Store</span><span class="kpi"><b class="num">250%</b><span data-l="ar">تنزيلات</span><span data-l="en">downloads</span></span><span class="kpi"><b class="num">25M+</b><span data-l="ar">ظهور</span><span data-l="en">impressions</span></span></div>
+        <div class="kpis"><span class="kpi"><b class="num">#1</b><span data-l="ar">App Store</span><span data-l="en">App Store</span></span><span class="kpi"><b class="num">250%</b><span data-l="ar">تحميلات</span><span data-l="en">downloads</span></span><span class="kpi"><b class="num">25M+</b><span data-l="ar">ظهور</span><span data-l="en">impressions</span></span></div>
       </div></div>
+
     </div>
   </div>
 </section>
@@ -417,116 +423,131 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
 <!-- QUOTE -->
 <div class="quote alt"><div class="wrap rv">
   <span class="q">“</span>
-  <blockquote><span data-l="ar">المنتج الجيد يبدأ من <em>فهم المشكلة</em> قبل الحل.. والصفقات تُبنى على <em>الثقة</em>، والأرقام تُبنى على <em>التنفيذ</em>.</span><span data-l="en">A good product starts by <em>understanding the problem</em> before the solution. Deals are built on <em>trust</em>; numbers are built on <em>execution</em>.</span></blockquote>
-  <cite><span data-l="ar">— عبدالرحمن الحمود</span><span data-l="en">— Abdulrahman Alhumud</span></cite>
+  <blockquote><span data-l="ar">قبل ما أسأل <em>«وش نبني؟»</em> أسأل <em>«وش المشكلة؟»</em>. كثير من المشاريع تتعثر لأنها بدأت بالسؤال الغلط.</span><span data-l="en">Before asking <em>“what should we build?”</em> I ask <em>“what's the actual problem?”</em> A lot of projects go wrong because they start with the wrong question.</span></blockquote>
+  <cite><span data-l="ar">عبدالرحمن الحمود</span><span data-l="en">Abdulrahman Alhumud</span></cite>
 </div></div>
 
 <!-- ACHIEVEMENTS -->
 <section id="achievements">
   <div class="wrap">
     <div class="sh rv">
-      <div class="tag"><span data-l="ar">قاعة الإنجازات</span><span data-l="en">Hall of achievements</span></div>
-      <h2><span data-l="ar">إنجازات تُروى بالأرقام</span><span data-l="en">Achievements told in numbers</span></h2>
-      <p><span data-l="ar">محطات فارقة صنعت الفرق في كل مرحلة من المسيرة.</span><span data-l="en">Milestones that made the difference at every stage of the journey.</span></p>
+      <div class="tag"><span data-l="ar">أرقام أفتخر فيها</span><span data-l="en">Numbers I'm proud of</span></div>
+      <h2><span data-l="ar">الشغل بالأرقام</span><span data-l="en">The work, in numbers</span></h2>
+      <p><span data-l="ar">كل رقم وراه قصة، وتفاصيلها في المسيرة فوق.</span><span data-l="en">Each number has a story behind it. The details are in the career section above.</span></p>
     </div>
     <div class="hall">
-      <div class="ach rv"><span class="yr2">2022</span><div class="medal">🏆</div><b>#1</b><h4><span data-l="ar">المركز الأول في App Store</span><span data-l="en">#1 on the App Store</span></h4><p><span data-l="ar">تطبيق «موجز» تصدّر المتجر في السعودية خلال 4 أشهر من الإطلاق.</span><span data-l="en">Mojaz topped the Saudi App Store within 4 months of launch.</span></p></div>
-      <div class="ach rv"><span class="yr2">2025</span><div class="medal">📈</div><b>4×</b><h4><span data-l="ar">نمو الإيرادات أربعة أضعاف</span><span data-l="en">4× revenue growth</span></h4><p><span data-l="ar">عبر المحفظة كاملة في القطاعات الثلاثة B2C و B2B و B2G.</span><span data-l="en">Across the full portfolio in B2C, B2B and B2G.</span></p></div>
-      <div class="ach rv"><span class="yr2">2023</span><div class="medal">🚚</div><b>500%</b><h4><span data-l="ar">نمو أسطول المركبات</span><span data-l="en">Vehicle-fleet growth</span></h4><p><span data-l="ar">أكبر توسع تشغيلي في المحفظة عبر صفقات استراتيجية ولوجستية.</span><span data-l="en">The portfolio's largest operational scale-up through strategic logistics deals.</span></p></div>
-      <div class="ach rv"><span class="yr2">2024</span><div class="medal">☁️</div><b>0</b><h4><span data-l="ar">صفر توقف في الترحيل السحابي</span><span data-l="en">Zero-downtime cloud migration</span></h4><p><span data-l="ar">ترحيل شامل إلى Google Cloud مع استمرارية كاملة للخدمة.</span><span data-l="en">End-to-end migration to Google Cloud with full service continuity.</span></p></div>
-      <div class="ach rv"><span class="yr2">B2G</span><div class="medal">🏛️</div><b>2</b><h4><span data-l="ar">الفوز بكراستي منافسة حكومية</span><span data-l="en">Two government tenders won</span></h4><p><span data-l="ar">بحل حوكمة لوجستيات الصهاريج للهيئة السعودية للمياه.</span><span data-l="en">With the water-tanker governance solution for the Saudi Water Authority.</span></p></div>
-      <div class="ach rv"><span class="yr2">2022–25</span><div class="medal">🚀</div><b>5 · 12</b><h4><span data-l="ar">منتجات وخدمات أُطلقت</span><span data-l="en">Products &amp; services launched</span></h4><p><span data-l="ar">5 منتجات و12 خدمة جديدة مبنية على سلوك أكثر من 1,000 عميل.</span><span data-l="en">5 products and 12 new services built on the behaviour of 1,000+ customers.</span></p></div>
-      <div class="ach rv"><span class="yr2">2025</span><div class="medal">🛡️</div><b>100%</b><h4><span data-l="ar">امتثال وأمان</span><span data-l="en">Compliance &amp; security</span></h4><p><span data-l="ar">اجتياز تدقيق OWASP لنظام REMS دون حوادث أمنية.</span><span data-l="en">REMS passed its OWASP audit with zero security incidents.</span></p></div>
-      <div class="ach rv"><span class="yr2">2022</span><div class="medal">📣</div><b>25M+</b><h4><span data-l="ar">ظهور تسويقي</span><span data-l="en">Campaign impressions</span></h4><p><span data-l="ar">حملات مع مؤثرين ومعارض سيارات رفعت التنزيلات 250%.</span><span data-l="en">Campaigns with influencers and dealerships that lifted downloads 250%.</span></p></div>
+      <div class="ach rv"><span class="yr2">2022</span><div class="medal">🏆</div><b>#1</b><h4><span data-l="ar">الأول في App Store</span><span data-l="en">#1 on the App Store</span></h4><p><span data-l="ar">«موجز» تصدّر المتجر السعودي بعد أربعة شهور من الإطلاق.</span><span data-l="en">Mojaz topped the Saudi App Store four months after launch.</span></p></div>
+      <div class="ach rv"><span class="yr2">2025</span><div class="medal">📈</div><b>4×</b><h4><span data-l="ar">الإيرادات أربعة أضعاف</span><span data-l="en">4× revenue</span></h4><p><span data-l="ar">على مستوى المحفظة كاملة: أفراد وشركات وحكومة.</span><span data-l="en">Across the whole portfolio: consumers, companies and government.</span></p></div>
+      <div class="ach rv"><span class="yr2">2023</span><div class="medal">🚚</div><b>500%</b><h4><span data-l="ar">نمو الأسطول</span><span data-l="en">Fleet growth</span></h4><p><span data-l="ar">من صفقات لوجستية مع شركاء جدد.</span><span data-l="en">Through logistics deals with new partners.</span></p></div>
+      <div class="ach rv"><span class="yr2">2024</span><div class="medal">☁️</div><b>0</b><h4><span data-l="ar">دقائق توقف</span><span data-l="en">Minutes of downtime</span></h4><p><span data-l="ar">طوال نقل المنصة كاملة إلى Google Cloud.</span><span data-l="en">During the entire move to Google Cloud.</span></p></div>
+      <div class="ach rv"><span class="yr2">B2G</span><div class="medal">🏛️</div><b>2</b><h4><span data-l="ar">منافستين حكوميتين</span><span data-l="en">Government tenders won</span></h4><p><span data-l="ar">فزنا فيها بنظام تتبع الصهاريج للهيئة السعودية للمياه.</span><span data-l="en">Won with our water-tanker tracking system for the Saudi Water Authority.</span></p></div>
+      <div class="ach rv"><span class="yr2">2022–25</span><div class="medal">🚀</div><b>5 · 12</b><h4><span data-l="ar">منتجات وخدمات</span><span data-l="en">Products &amp; services</span></h4><p><span data-l="ar">5 منتجات و12 خدمة، كلها مبنية على بيانات استخدام حقيقية.</span><span data-l="en">5 products and 12 services, all built on real usage data.</span></p></div>
+      <div class="ach rv"><span class="yr2">2025</span><div class="medal">🛡️</div><b>100%</b><h4><span data-l="ar">امتثال أمني</span><span data-l="en">Security compliance</span></h4><p><span data-l="ar">REMS اجتاز تدقيق OWASP بدون أي حادثة أمنية.</span><span data-l="en">REMS passed its OWASP audit with zero security incidents.</span></p></div>
+      <div class="ach rv"><span class="yr2">2022</span><div class="medal">📣</div><b>25M+</b><h4><span data-l="ar">ظهور</span><span data-l="en">Impressions</span></h4><p><span data-l="ar">من حملات «موجز» اللي رفعت التحميلات 250%.</span><span data-l="en">From the Mojaz campaigns that lifted downloads 250%.</span></p></div>
     </div>
   </div>
 </section>
 
-<!-- GOVERNMENT -->
-<section id="gov" class="alt">
+<!-- GALLERY -->
+<section id="gallery" class="alt">
   <div class="wrap">
     <div class="sh rv">
-      <div class="tag"><span data-l="ar">المشاريع الحكومية</span><span data-l="en">Government portfolio</span></div>
-      <h2><span data-l="ar">حلول مخصّصة لأهم الجهات في المملكة</span><span data-l="en">Custom solutions for the Kingdom's critical entities</span></h2>
-      <p><span data-l="ar">كل مشروع يبدأ بفهم الاحتياج الفعلي للجهة ومشغّلها الميداني، وينتهي بأثر قابل للقياس.</span><span data-l="en">Each engagement starts with the entity's real need and its field operators, and ends with measurable impact.</span></p>
+      <div class="tag"><span data-l="ar">من الشغل</span><span data-l="en">On the job</span></div>
+      <h2><span data-l="ar">لقطات من الميدان</span><span data-l="en">Snapshots from the field</span></h2>
+    </div>
+    <div class="gal rv" id="gal"></div>
+  </div>
+</section>
+
+<!-- GOVERNMENT -->
+<section id="gov">
+  <div class="wrap">
+    <div class="sh rv">
+      <div class="tag"><span data-l="ar">مشاريع حكومية</span><span data-l="en">Government work</span></div>
+      <h2><span data-l="ar">شغل مع جهات حكومية</span><span data-l="en">Work with government entities</span></h2>
+      <p><span data-l="ar">في الجهات الحكومية، اللي يوقّع غالبًا مو هو اللي يستخدم النظام. عشان كذا أجلس مع الطرفين.</span><span data-l="en">In government, the person who signs is usually not the person who uses the system, so I sit down with both.</span></p>
     </div>
     <div class="gov">
-      <div class="gc rv"><div class="ent"><i>💧</i><div><h3><span data-l="ar">حوكمة لوجستيات صهاريج المياه</span><span data-l="en">Water-tanker logistics governance</span></h3><small><span data-l="ar">الهيئة السعودية للمياه</span><span data-l="en">Saudi Water Authority</span></small></div></div>
-        <p><span data-l="ar">تصميم حل لأتمتة وحوكمة تتبّع صهاريج المياه بلوحات متابعة ومسارات عمل يومية، بدل المتابعة اليدوية محدودة الرؤية.</span><span data-l="en">Designed a solution automating and governing water-tanker tracking with dashboards and daily workflows, replacing low-visibility manual follow-up.</span></p>
-        <div class="imp"><span data-l="ar">الأثر: المساهمة في الفوز بكراستي منافسة ورفع جاهزية الحل للتوسع.</span><span data-l="en">Impact: helped win two competitive tenders and readied the solution to scale.</span></div></div>
-      <div class="gc rv"><div class="ent"><i>🌿</i><div><h3><span data-l="ar">«حافظ» — إدارة عمليات المراقبين</span><span data-l="en">Hafez — field-inspector operations</span></h3><small><span data-l="ar">وزارة البيئة والمياه والزراعة</span><span data-l="en">MEWA</span></small></div></div>
-        <p><span data-l="ar">نظام موحّد للمهام اليومية والتقارير وسير العمل الميداني للمراقبين، بعد توثيق سير العمل القائم وفجوات المتابعة.</span><span data-l="en">A unified system for inspectors' daily tasks, reports and field workflows, built after mapping existing workflows and follow-up gaps.</span></p>
-        <div class="imp"><span data-l="ar">الأثر: تنظيم العمل الميداني وتقليل الجهد التشغيلي على المراقبين والمشرفين.</span><span data-l="en">Impact: organised field work and reduced operational load on inspectors and supervisors.</span></div></div>
-      <div class="gc rv"><div class="ent"><i>⚡</i><div><h3><span data-l="ar">إثبات مفهوم (POC) للمركبات</span><span data-l="en">Vehicle proof of concept</span></h3><small><span data-l="ar">وزارة الطاقة</span><span data-l="en">Ministry of Energy</span></small></div></div>
-        <p><span data-l="ar">تجربة محدودة بمعايير قياس واضحة على المركبات الشخصية للتحقق من الجدوى التقنية والتشغيلية، ضمن منصة تغطي ثلاثة قطاعات طاقة.</span><span data-l="en">A scoped pilot on private vehicles with clear success metrics to validate technical and operational fit, within a platform spanning three energy sectors.</span></p>
-        <div class="imp"><span data-l="ar">الأثر: قرار توسع مبني على نتائج فعلية وتقليل مخاطر التنفيذ.</span><span data-l="en">Impact: a scale decision grounded in real results, with lower delivery risk.</span></div></div>
-      <div class="gc rv"><div class="ent"><i>🚰</i><div><h3><span data-l="ar">الرصد والرقابة على الصهاريج</span><span data-l="en">Tanker monitoring &amp; control</span></h3><small><span data-l="ar">قطاع المياه · أمانة جدة</span><span data-l="en">Water sector · Jeddah Municipality</span></small></div></div>
-        <p><span data-l="ar">منصة واحدة تغطي المياه الصالحة للشرب وغير الصالحة، واستخدامات مياه الصرف الصحي الخاصة بأمانة جدة.</span><span data-l="en">One platform covering potable and non-potable water, plus Jeddah Municipality's wastewater use cases.</span></p>
-        <div class="imp"><span data-l="ar">الأثر: توسيع حالات الاستخدام ضمن منصة موحّدة ورفع الرقابة التشغيلية.</span><span data-l="en">Impact: more use cases on one platform and stronger operational oversight.</span></div></div>
+      <div class="gc rv"><div class="ent"><i>💧</i><div><h3><span data-l="ar">تتبع صهاريج المياه</span><span data-l="en">Tracking water tankers</span></h3><small><span data-l="ar">الهيئة السعودية للمياه</span><span data-l="en">Saudi Water Authority</span></small></div></div>
+        <p><span data-l="ar">كانت المتابعة يدوية، وصعب تعرف وين الصهريج ومتى وصل. صممنا نظام تتبع بلوحات متابعة يستخدمها الفريق كل يوم.</span><span data-l="en">Tracking was manual, so it was hard to know where a tanker was or when it arrived. We designed a tracking system with dashboards the team uses every day.</span></p>
+        <div class="imp"><span data-l="ar">النتيجة: فزنا فيه بكراستي منافسة.</span><span data-l="en">Result: it won us two tenders.</span></div></div>
+
+      <div class="gc rv"><div class="ent"><i>🌿</i><div><h3><span data-l="ar">«حافظ» للمراقبين الميدانيين</span><span data-l="en">Hafez, for field inspectors</span></h3><small><span data-l="ar">وزارة البيئة والمياه والزراعة</span><span data-l="en">MEWA</span></small></div></div>
+        <p><span data-l="ar">المراقبين كانوا يتابعون مهامهم وتقاريرهم في أكثر من مكان. رافقناهم في شغلهم الميداني، وبعدها جمعنا كل شي في نظام واحد.</span><span data-l="en">Inspectors tracked their tasks and reports in several places. We shadowed them in the field, then put everything in one system.</span></p>
+        <div class="imp"><span data-l="ar">النتيجة: شغل ميداني أوضح، وجهد أقل على المراقبين والمشرفين.</span><span data-l="en">Result: clearer field work and less effort for inspectors and supervisors.</span></div></div>
+
+      <div class="gc rv"><div class="ent"><i>⚡</i><div><h3><span data-l="ar">تجربة قبل التوسع</span><span data-l="en">A pilot before scaling</span></h3><small><span data-l="ar">وزارة الطاقة</span><span data-l="en">Ministry of Energy</span></small></div></div>
+        <p><span data-l="ar">قبل ما نتوسع، جربنا الحل على المركبات الشخصية بمعايير قياس محددة، عشان نتأكد إنه يشتغل فعلًا على الأرض.</span><span data-l="en">Before scaling up, we piloted the solution on private vehicles with set metrics to make sure it really worked on the ground.</span></p>
+        <div class="imp"><span data-l="ar">النتيجة: قرار التوسع انبنى على نتائج فعلية.</span><span data-l="en">Result: the decision to scale was based on actual results.</span></div></div>
+
+      <div class="gc rv"><div class="ent"><i>🚰</i><div><h3><span data-l="ar">رقابة الصهاريج في جدة</span><span data-l="en">Tanker monitoring in Jeddah</span></h3><small><span data-l="ar">قطاع المياه · أمانة جدة</span><span data-l="en">Water sector · Jeddah Municipality</span></small></div></div>
+        <p><span data-l="ar">منصة وحدة تراقب صهاريج مياه الشرب وغير الشرب، وصهاريج الصرف الصحي التابعة لأمانة جدة.</span><span data-l="en">One platform that monitors potable and non-potable water tankers, plus Jeddah Municipality's wastewater tankers.</span></p>
+        <div class="imp"><span data-l="ar">النتيجة: استخدامات أكثر على نفس المنصة، ورقابة أدق.</span><span data-l="en">Result: more use cases on one platform, and tighter oversight.</span></div></div>
+
     </div>
     <div class="grid4" style="margin-top:20px">
-      <div class="mini rv"><span class="chip">ZATCA</span><h4><span data-l="ar">هيئة الزكاة والضريبة والجمارك</span><span data-l="en">Zakat, Tax &amp; Customs</span></h4><p><span data-l="ar">نظام امتثال وتقارير متكامل.</span><span data-l="en">Integrated compliance and reporting system.</span></p></div>
-      <div class="mini rv"><span class="chip">MISA</span><h4><span data-l="ar">وزارة الاستثمار</span><span data-l="en">Ministry of Investment</span></h4><p><span data-l="ar">خدمات رقمية لتسهيل الاستثمار من البداية للنهاية.</span><span data-l="en">End-to-end investment facilitation services.</span></p></div>
-      <div class="mini rv"><span class="chip">IMAM · PNU</span><h4><span data-l="ar">التعليم العالي</span><span data-l="en">Higher education</span></h4><p><span data-l="ar">منصة خدمات جامعية للطلاب والكادر والإدارة.</span><span data-l="en">University services platform for students, faculty and admin.</span></p></div>
-      <div class="mini rv"><span class="chip">TGA</span><h4><span data-l="ar">هيئة النقل</span><span data-l="en">Transport Authority</span></h4><p><span data-l="ar">منصة عمليات تنظيمية تضمن الامتثال التشريعي.</span><span data-l="en">Regulatory operations platform for legislative compliance.</span></p></div>
+      <div class="mini rv"><span class="chip">ZATCA</span><h4><span data-l="ar">هيئة الزكاة والضريبة والجمارك</span><span data-l="en">Zakat, Tax &amp; Customs</span></h4><p><span data-l="ar">نظام امتثال وتقارير.</span><span data-l="en">A compliance and reporting system.</span></p></div>
+      <div class="mini rv"><span class="chip">MISA</span><h4><span data-l="ar">وزارة الاستثمار</span><span data-l="en">Ministry of Investment</span></h4><p><span data-l="ar">خدمات رقمية تسهّل على المستثمرين.</span><span data-l="en">Digital services that make life easier for investors.</span></p></div>
+      <div class="mini rv"><span class="chip">IMAM · PNU</span><h4><span data-l="ar">الجامعات</span><span data-l="en">Universities</span></h4><p><span data-l="ar">خدمات للطلاب والأساتذة والإدارة.</span><span data-l="en">Services for students, faculty and administration.</span></p></div>
+      <div class="mini rv"><span class="chip">TGA</span><h4><span data-l="ar">هيئة النقل</span><span data-l="en">Transport Authority</span></h4><p><span data-l="ar">منصة تساعد الهيئة تلتزم بالأنظمة.</span><span data-l="en">A platform that helps the authority stay compliant.</span></p></div>
     </div>
   </div>
 </section>
 
 <!-- SYSTEMS -->
-<section id="systems">
+<section id="systems" class="alt">
   <div class="wrap">
     <div class="sh rv">
-      <div class="tag"><span data-l="ar">الأنظمة والأتمتة</span><span data-l="en">Systems &amp; automation</span></div>
-      <h2><span data-l="ar">أنظمة بنيتُها لتعمل الإدارة بلا احتكاك</span><span data-l="en">Systems I built so management runs without friction</span></h2>
+      <div class="tag"><span data-l="ar">أدوات بنيتها</span><span data-l="en">Tools I built</span></div>
+      <h2><span data-l="ar">أدوات وفّرت علينا وقت كثير</span><span data-l="en">Tools that saved us a lot of time</span></h2>
     </div>
     <div class="grid4">
-      <div class="mini rv"><span class="chip">Governance</span><h4><span data-l="ar">زمام</span><span data-l="en">Zimam</span></h4><p><span data-l="ar">لوحة حوكمة تنفيذية بمؤشرات أداء لحظية ومسارات تدقيق.</span><span data-l="en">Executive governance dashboard with real-time KPIs and audit trails.</span></p></div>
-      <div class="mini rv"><span class="chip">GCP</span><h4>HubEat</h4><p><span data-l="ar">منصة لتحسين الأساطيل واللوجستيات على Google Cloud.</span><span data-l="en">Fleet and logistics optimisation hub on Google Cloud.</span></p></div>
-      <div class="mini rv"><span class="chip">OWASP</span><h4>REMS</h4><p><span data-l="ar">محرك امتثال تنظيمي وأمني اجتاز تدقيق OWASP.</span><span data-l="en">Regulatory and security compliance engine, OWASP-audited.</span></p></div>
-      <div class="mini rv"><span class="chip">Jira · Outlook · AI</span><h4><span data-l="ar">مركز التقارير الآلي</span><span data-l="en">Automated reporting hub</span></h4><p><span data-l="ar">تقارير يومية تُولَّد آليًا من Jira وتُرسل عبر Outlook لمتابعة 55+ عقدًا.</span><span data-l="en">Daily reports auto-generated from Jira and sent via Outlook, tracking 55+ contracts.</span></p></div>
+      <div class="mini rv"><span class="chip">Governance</span><h4><span data-l="ar">زمام</span><span data-l="en">Zimam</span></h4><p><span data-l="ar">لوحة تشوف فيها الإدارة العليا مؤشرات الأداء أول بأول.</span><span data-l="en">A dashboard where senior management sees KPIs as they change.</span></p></div>
+      <div class="mini rv"><span class="chip">GCP</span><h4>HubEat</h4><p><span data-l="ar">منصة لإدارة الأساطيل واللوجستيات على Google Cloud.</span><span data-l="en">A fleet and logistics platform on Google Cloud.</span></p></div>
+      <div class="mini rv"><span class="chip">OWASP</span><h4>REMS</h4><p><span data-l="ar">نظام امتثال تنظيمي وأمني، اجتاز تدقيق OWASP.</span><span data-l="en">A regulatory and security compliance system that passed an OWASP audit.</span></p></div>
+      <div class="mini rv"><span class="chip">Jira · Outlook · AI</span><h4><span data-l="ar">التقارير التلقائية</span><span data-l="en">Automatic reports</span></h4><p><span data-l="ar">تقارير يومية تطلع من Jira وتوصل بالإيميل، وتغطي أكثر من 55 عقد.</span><span data-l="en">Daily reports pulled from Jira and emailed automatically, covering 55+ contracts.</span></p></div>
     </div>
   </div>
 </section>
 
 <!-- METHOD -->
-<section class="alt">
+<section>
   <div class="wrap">
     <div class="sh rv">
-      <div class="tag"><span data-l="ar">المنهجية</span><span data-l="en">Method</span></div>
-      <h2><span data-l="ar">كيف أحوّل الاحتياج إلى منتج قابل للقياس</span><span data-l="en">How I turn a need into a measurable product</span></h2>
+      <div class="tag"><span data-l="ar">طريقتي</span><span data-l="en">How I work</span></div>
+      <h2><span data-l="ar">من الطلب إلى منتج نقدر نقيسه</span><span data-l="en">From a request to a product we can measure</span></h2>
     </div>
     <div class="steps">
-      <div class="step rv"><h4><span data-l="ar">فهم المشكلة</span><span data-l="en">Frame the problem</span></h4><p><span data-l="ar">الفصل بين الطلب المباشر والاحتياج الفعلي.</span><span data-l="en">Separate the request from the real need.</span></p></div>
-      <div class="step rv"><h4><span data-l="ar">تحليل السوق</span><span data-l="en">Market analysis</span></h4><p><span data-l="ar">حجم الفرصة والسياق التنظيمي والقيود.</span><span data-l="en">Opportunity size, regulation and constraints.</span></p></div>
-      <div class="step rv"><h4><span data-l="ar">تحليل المنافسين</span><span data-l="en">Competitors</span></h4><p><span data-l="ar">قراءة تقنية وتشغيلية للفجوات وفرص التمايز.</span><span data-l="en">Technical and operational gaps and differentiation.</span></p></div>
-      <div class="step rv"><h4><span data-l="ar">فهم العميل</span><span data-l="en">Know the user</span></h4><p><span data-l="ar">صاحب القرار والمستخدم الميداني معًا.</span><span data-l="en">Both the decision-maker and the field user.</span></p></div>
-      <div class="step rv"><h4><span data-l="ar">المنتج والقياس</span><span data-l="en">Ship &amp; measure</span></h4><p><span data-l="ar">أولويات وخارطة طريق ومعايير نجاح تُتابَع بعد الإطلاق.</span><span data-l="en">Priorities, roadmap and success metrics tracked post-launch.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">وش المشكلة؟</span><span data-l="en">What's the problem?</span></h4><p><span data-l="ar">أفرّق بين اللي طلبه العميل واللي يحتاجه فعلًا.</span><span data-l="en">I separate what the client asked for from what they actually need.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">السوق</span><span data-l="en">The market</span></h4><p><span data-l="ar">حجم الفرصة، والأنظمة، والقيود.</span><span data-l="en">How big the opportunity is, the regulations, the constraints.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">المنافسين</span><span data-l="en">Competitors</span></h4><p><span data-l="ar">وش يسوون، ووين يقصّرون.</span><span data-l="en">What they do, and where they fall short.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">المستخدم</span><span data-l="en">The user</span></h4><p><span data-l="ar">أجلس مع صاحب القرار، ومع اللي بيستخدم النظام.</span><span data-l="en">I sit with the decision-maker and with the person who'll use the system.</span></p></div>
+      <div class="step rv"><h4><span data-l="ar">نطلق ونقيس</span><span data-l="en">Ship and measure</span></h4><p><span data-l="ar">أولويات واضحة، وأرقام نتابعها بعد الإطلاق.</span><span data-l="en">Clear priorities, and numbers we track after launch.</span></p></div>
     </div>
   </div>
 </section>
 
 <!-- SKILLS -->
-<section id="skills">
+<section id="skills" class="alt">
   <div class="wrap">
     <div class="sh rv">
       <div class="tag"><span data-l="ar">المهارات</span><span data-l="en">Skills</span></div>
-      <h2><span data-l="ar">الكفاءات الكاملة</span><span data-l="en">Full competency stack</span></h2>
+      <h2><span data-l="ar">اللي أشتغل فيه</span><span data-l="en">What I work with</span></h2>
     </div>
     <div class="sk">
       <div class="skb rv"><h4><span data-l="ar">إدارة المشاريع والحوكمة</span><span data-l="en">Project management &amp; governance</span></h4><div class="pills"><span>PMP® · PMBOK</span><span>PMO Governance</span><span>Risk Management</span><span>Portfolio Management</span><span>Agile / Scrum</span><span>OKRs</span><span>Budget Governance</span><span>Procurement &amp; Contracts</span><span>Crisis Management</span></div></div>
       <div class="skb rv"><h4><span data-l="ar">إدارة المنتجات</span><span data-l="en">Product management</span></h4><div class="pills"><span>Product Discovery</span><span>Market Research</span><span>Competitive Analysis</span><span>Product Strategy</span><span>Roadmapping</span><span>Prioritization</span><span>Customer Journey</span><span>Go-to-Market</span><span>Product Analytics &amp; KPIs</span><span>Government Products</span></div></div>
-      <div class="skb rv"><h4><span data-l="ar">التقنية والقيادة</span><span data-l="en">Technology &amp; leadership</span></h4><div class="pills"><span>Google Cloud (GCP)</span><span>Jira · Automation</span><span>Odoo · Zoho CRM</span><span>AI Agents · Vibe Coding</span><span>OWASP Compliance</span><span>Design Thinking</span><span>Stakeholder Management (11+)</span><span>Team Leadership (45)</span><span>B2C · B2B · B2G</span></div></div>
+      <div class="skb rv"><h4><span data-l="ar">التقنية والقيادة</span><span data-l="en">Tech &amp; leadership</span></h4><div class="pills"><span>Google Cloud (GCP)</span><span>Jira · Automation</span><span>Odoo · Zoho CRM</span><span>AI Agents · Vibe Coding</span><span>OWASP Compliance</span><span>Design Thinking</span><span>Stakeholder Management</span><span>Team Leadership</span><span>B2C · B2B · B2G</span></div></div>
     </div>
   </div>
 </section>
 
 <!-- CLIENTS -->
-<section class="alt">
+<section>
   <div class="wrap">
     <div class="sh rv" style="margin-inline:auto;text-align:center">
-      <div class="tag"><span data-l="ar">جهات عملت معها</span><span data-l="en">Organizations served</span></div>
-      <h2><span data-l="ar">ثقة الجهات الحكومية والشركات الكبرى</span><span data-l="en">Trusted by government and enterprise</span></h2>
+      <div class="tag"><span data-l="ar">جهات اشتغلت معها</span><span data-l="en">Who I've worked with</span></div>
+      <h2><span data-l="ar">من الوزارات إلى شركات الطاقة</span><span data-l="en">From ministries to energy companies</span></h2>
     </div>
     <div class="logos rv"><figure class="lt"><img src="logos/swa.png" alt="Saudi Water Authority" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">الهيئة السعودية للمياه</span><span data-l="en">Saudi Water Authority</span></figcaption></figure><figure class="lt"><img style="background:#fff" src="logos/moenergy-official.png" alt="Ministry of Energy" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">وزارة الطاقة</span><span data-l="en">Ministry of Energy</span></figcaption></figure><figure class="lt"><img src="logos/mewa.png" alt="MEWA" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">وزارة البيئة والمياه والزراعة</span><span data-l="en">MEWA</span></figcaption></figure><figure class="lt"><img src="logos/zatca.svg" alt="ZATCA" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">هيئة الزكاة والضريبة والجمارك</span><span data-l="en">ZATCA</span></figcaption></figure><figure class="lt"><img src="logos/misa.svg" alt="Ministry of Investment" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">وزارة الاستثمار</span><span data-l="en">Ministry of Investment</span></figcaption></figure><figure class="lt"><img src="logos/imamu.png" alt="Imam University" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">جامعة الإمام</span><span data-l="en">Imam University</span></figcaption></figure><figure class="lt"><img src="logos/petromin.png" alt="Petromin" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">بترومين</span><span data-l="en">Petromin</span></figcaption></figure><figure class="lt"><img style="background:#1b2a44" src="logos/sasco.png" alt="SASCO" onerror="this.closest('figure').remove()"><figcaption><span data-l="ar">ساسكو</span><span data-l="en">SASCO</span></figcaption></figure></div>
     <div class="marq rv"><div class="wall">
@@ -568,8 +589,8 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
   <div class="wrap">
     <div class="contact rv">
       <div class="tag"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></div>
-      <h2><span data-l="ar">لنبنِ الأثر القادم معًا</span><span data-l="en">Let's build the next impact together</span></h2>
-      <p><span data-l="ar">منفتح على أدوار قيادة المشاريع والمنتجات في القطاع الحكومي وقطاع الطاقة والموارد الطبيعية والتقنية.</span><span data-l="en">Open to project and product leadership roles in government, energy &amp; natural resources, and technology.</span></p>
+      <h2><span data-l="ar">عندك مشروع؟ خلنا نتكلم</span><span data-l="en">Got a project? Let's talk</span></h2>
+      <p><span data-l="ar">أبحث حاليًا عن دور في قيادة المشاريع أو المنتجات، خصوصًا في القطاع الحكومي والطاقة والتقنية.</span><span data-l="en">I'm currently looking for a project or product leadership role, especially in government, energy or tech.</span></p>
       <div class="cl">
         <a href="tel:+966593935677">📞 +966 59 393 5677</a>
         <a href="mailto:A.alhumud0@gmail.com">✉️ A.alhumud0@gmail.com</a>
@@ -579,7 +600,8 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
   </div>
 </section>
 
-<footer><span class="num">© 2026</span> <span data-l="ar">عبدالرحمن الحمود · مدير مشاريع ومنتجات</span><span data-l="en">Abdulrahman Alhumud · Project &amp; Product Manager</span></footer>
+<footer><span class="num">© 2026</span> <span data-l="ar">عبدالرحمن الحمود</span><span data-l="en">Abdulrahman Alhumud</span></footer>
+
 
 <script>
 (function(){
@@ -608,6 +630,13 @@ html,body{overflow-x:clip}.hero{overflow:hidden}
     e.target.querySelectorAll('.stat b').forEach(function(b){var n=b.firstChild;if(!n||n.nodeType!==3)return;var t=parseInt(n.nodeValue,10);if(isNaN(t))return;var st=null;
       function f(ts){if(!st)st=ts;var p=Math.min((ts-st)/1400,1);n.nodeValue=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})
   })},{threshold:.4});document.querySelectorAll('.stats').forEach(function(el){cio.observe(el)})}
+
+  // gallery: shows photos placed at images/li-1.jpg … li-12.jpg in order; the section stays hidden if none exist
+  (function(){var g=document.getElementById('gal');if(!g)return;var sec=document.getElementById('gallery'),nav=document.querySelector('a[href="#gallery"]');
+    sec.style.display='none';if(nav)nav.style.display='none';
+    for(var i=1;i<=12;i++){var f=document.createElement('figure'),im=new Image();im.alt='';f.style.display='none';f.appendChild(im);g.appendChild(f);
+      im.onload=function(){this.parentNode.style.display='';sec.style.display='';if(nav)nav.style.display=''};
+      im.onerror=function(){this.parentNode.remove()};im.src='images/li-'+i+'.jpg'}})();
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 })();
